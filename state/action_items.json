@@ -3411,7 +3411,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-11-20T09:36:36Z",
-    "nudgeThreadTs": "1796038556.089279",
+    "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3422,7 +3422,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-11-20T09:36:36Z",
-    "nudgeThreadTs": "1796038556.089279",
+    "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3433,7 +3433,7 @@
     "owner": "Kelvin + Igor",
     "status": "open",
     "createdAt": "2026-11-20T09:36:36Z",
-    "nudgeThreadTs": "1796038556.089279",
+    "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3444,7 +3444,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-11-25T10:37:37Z",
-    "nudgeThreadTs": "1796038556.089279",
+    "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3455,7 +3455,7 @@
     "owner": "People leadership",
     "status": "open",
     "createdAt": "2026-11-25T10:37:37Z",
-    "nudgeThreadTs": "1796038556.089279",
+    "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3466,7 +3466,7 @@
     "owner": "Workshop group",
     "status": "open",
     "createdAt": "2026-11-25T10:37:37Z",
-    "nudgeThreadTs": "1796038556.089279",
+    "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3477,7 +3477,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-11-30T05:36:04Z",
-    "nudgeThreadTs": "1796038556.089279",
+    "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3488,7 +3488,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-11-30T05:36:04Z",
-    "nudgeThreadTs": "1796038556.089279",
+    "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3499,8 +3499,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-01T05:36:00Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 319,
@@ -3510,7 +3510,139 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-01T05:36:00Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 320,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Get Nick's detailed feedback on Shannon (SPM) logged and close the loop on the escalation to Chung",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 321,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Chase Adika (out sick) for feedback on Ashish and the other SPM candidate",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 322,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Confirm the 2-day office arrangement for the SEO contract role with management, then close the role",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 323,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Check with Nicholas (loop in Abhishek if virtual) whether Indonesian Bahasa works for UX Researcher, then expand sourcing to Indonesia",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 324,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Check the budget for the UX Researcher role",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 325,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Follow up next Monday on row 78's Carousell test result and ask whether he's open to relocating to Malaysia",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 326,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Double-check that the screening questions copied over to the duplicated Senior Backend India posting",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 327,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Post the SRE job on the Carousell India careers page (Bangalore) with the Malaysia-office and relocation note",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 328,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Push more Senior Backend profiles from the prioritised companies (MakeMyTrip, Lenskart, Nykaa, Yatra, etc.)",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 329,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Decide on dropping Anuran (Automation Engineer) after he missed round one twice",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 330,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "15-20 minute session to review what was shared with Pattanaik and work out SRE JL banding with rough market figures",
+    "owner": "Abhishek + Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 331,
+    "meetingTitle": "Weekly Cadence",
+    "emailThreadId": "1a2305e27b1d9308",
+    "description": "Explore the Claude/WhatsApp outreach automation for rejected lead-engineer applicants (feasibility/bandwidth)",
+    "owner": "Sheryl",
+    "status": "open",
+    "createdAt": "2026-12-01T07:35:57Z",
+    "nudgeThreadTs": "1796110572.450299",
+    "nudgeChannelId": "D026A8WF8BY"
   }
 ]

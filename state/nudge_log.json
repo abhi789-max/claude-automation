@@ -374,5 +374,9 @@
   "2026-11-30": {
     "nudge1Sent": true,
     "nudge2Sent": true
+  },
+  "2026-12-01": {
+    "nudge1Sent": true,
+    "nudge2Sent": false
   }
 }

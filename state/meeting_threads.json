@@ -1357,5 +1357,23 @@
     "meetingId": null,
     "emailThreadId": null,
     "lastHandledTs": "1796038556.089279"
+  },
+  {
+    "threadTs": "1796110542.272259",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Weekly Cadence",
+    "type": "General internal meeting",
+    "meetingId": "a9BJ7uzb7Y0BUqTCT5bQ",
+    "emailThreadId": "1a2305e27b1d9308",
+    "lastHandledTs": "1796110542.272259"
+  },
+  {
+    "threadTs": "1796110572.450299",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Open action items check-in",
+    "type": "General internal meeting",
+    "meetingId": null,
+    "emailThreadId": null,
+    "lastHandledTs": "1796110572.450299"
   }
 ]

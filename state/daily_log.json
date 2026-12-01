@@ -1508,6 +1508,27 @@
         "Abhishek: follow up on take-home and move to LLD round; handle joining-bonus ask at offer stage"
       ],
       "conversationHighlight": "Candidate asked whether the lead effectively acts as an EM; told Lead and EM are both L5, Vlad does people management, EM or Principal (L6) growth paths."
+    },
+    {
+      "meetingTitle": "Weekly Cadence",
+      "type": "General internal meeting",
+      "emailThreadId": "1a2305e27b1d9308",
+      "discussionSummary": "MUDA weekly sync with Sheryl: SPM escalation (Nick went to Chung about Shannon, who is a no-go); Ashish continues in SPM despite a confidential lead product role heads-up; SEO contract close to done; UX Researcher pool narrow, consider Indonesia; Senior Backend JL6 has no round-one candidates, so the job was duplicated to the India careers page with relocation; SRE test too long and banding still needed; Automation Engineer candidate flaky; idea for a Claude/WhatsApp outreach automation.",
+      "actionItems": [
+        "Sheryl: Get Nick's detailed feedback on Shannon (SPM) logged and close the loop on the escalation to Chung",
+        "Sheryl: Chase Adika (out sick) for feedback on Ashish and the other SPM candidate",
+        "Sheryl: Confirm the 2-day office arrangement for the SEO contract role with management, then close the role",
+        "Sheryl: Check with Nicholas (loop in Abhishek if virtual) whether Indonesian Bahasa works for UX Researcher, then expand sourcing to Indonesia",
+        "Sheryl: Check the budget for the UX Researcher role",
+        "Sheryl: Follow up next Monday on row 78's Carousell test result and ask whether he's open to relocating to Malaysia",
+        "Sheryl: Double-check that the screening questions copied over to the duplicated Senior Backend India posting",
+        "Sheryl: Post the SRE job on the Carousell India careers page (Bangalore) with the Malaysia-office and relocation note",
+        "Sheryl: Push more Senior Backend profiles from the prioritised companies (MakeMyTrip, Lenskart, Nykaa, Yatra, etc.)",
+        "Sheryl: Decide on dropping Anuran (Automation Engineer) after he missed round one twice",
+        "Abhishek + Sheryl: 15-20 minute session to review what was shared with Pattanaik and work out SRE JL banding with rough market figures",
+        "Sheryl: Explore the Claude/WhatsApp outreach automation for rejected lead-engineer applicants (feasibility/bandwidth)"
+      ],
+      "conversationHighlight": "Abhishek: with AI developments, automation/test candidates may hesitate or pull out late, so 'be highly prudent' and raise any yellow or red flag early."
     }
   ]
 }
