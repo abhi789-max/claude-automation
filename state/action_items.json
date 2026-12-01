@@ -3666,5 +3666,27 @@
     "createdAt": "2026-12-01T08:36:27Z",
     "nudgeThreadTs": null,
     "nudgeChannelId": null
+  },
+  {
+    "seq": 334,
+    "meetingTitle": "Meeting Transcription (Stuti Sinha screen)",
+    "emailThreadId": "1a2300bbaee30922",
+    "description": "Follow up on Stuti Sinha's take-home submission (shared 1 Dec, 3–5 days) and schedule the LLD round if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-01T10:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 335,
+    "meetingTitle": "Meeting Transcription (Stuti Sinha screen)",
+    "emailThreadId": "1a2300bbaee30922",
+    "description": "Confirm Stuti Sinha's firm start date (away ~2 weeks from next week; January tentative)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-01T10:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
