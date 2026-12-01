@@ -1374,6 +1374,15 @@
     "type": "General internal meeting",
     "meetingId": null,
     "emailThreadId": null,
-    "lastHandledTs": "1796110572.450299"
+    "lastHandledTs": "1796111918.308259"
+  },
+  {
+    "threadTs": "1796124979.391259",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Open action items check-in",
+    "type": "General internal meeting",
+    "meetingId": null,
+    "emailThreadId": null,
+    "lastHandledTs": "1796124979.391259"
   }
 ]

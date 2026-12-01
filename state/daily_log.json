@@ -1551,6 +1551,16 @@
         "Abhishek: Confirm Stuti Sinha's firm start date (away ~2 weeks from next week; January tentative)"
       ],
       "conversationHighlight": "\"I have been part of a layoff in June… I was doing my executive diploma in AI/ML, so it just got completed.\""
+    },
+    {
+      "meetingTitle": "Meeting Transcription",
+      "type": "Candidate interview",
+      "emailThreadId": "1a2300bbaee30922",
+      "discussionSummary": "Recruiter screen with Kamnee Maran (~5 yrs at PhonePe, Pune) for Lead Software Engineer, Pro Seller vertical. Mostly Abhishek's pitch of Carousell, role and 5-round process; no technical discussion. Resigned (LWD 15 Jan), wants broader tech-leadership role; 52L fixed + illiquid ESOPs, expects ~75 LPA (within 80 cap). Recommendation: Insufficient evidence.",
+      "actionItems": [
+        "Abhishek: follow up on Kamnee Maran's take-home (promised this week) and schedule LLD round around their slot constraints"
+      ],
+      "conversationHighlight": "\"I'm not growing as much… I have to look out for some broader technical leadership sort of role.\""
     }
   ]
 }

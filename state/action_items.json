@@ -3653,8 +3653,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-01T08:36:27Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796124979.391259",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 333,
@@ -3664,8 +3664,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-01T08:36:27Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796124979.391259",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 334,
@@ -3675,8 +3675,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-01T10:36:00Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796124979.391259",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 335,
@@ -3686,7 +3686,18 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-01T10:36:00Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796124979.391259",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 336,
+    "meetingTitle": "Meeting Transcription (Kamnee Maran screen)",
+    "emailThreadId": "1a2300bbaee30922",
+    "description": "Follow up on Kamnee Maran's take-home submission (promised this week) and schedule the LLD round (candidate prefers slots not before 11am / after 1pm; Singapore panel)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-01T11:36:00Z",
+    "nudgeThreadTs": "1796124979.391259",
+    "nudgeChannelId": "D026A8WF8BY"
   }
 ]
