@@ -378,5 +378,15 @@
     "meetingId": "LE0lz9DgDED0ZcU98hfw",
     "emailThreadId": "1a2300bbaee30922",
     "lastHandledTs": "1796103368.397629"
+  },
+  {
+    "threadTs": "1796114167.658719",
+    "channelId": "D026A8WF8BY",
+    "roleKey": "senior manager corporate it",
+    "roleLabel": "Senior Manager, Corporate IT",
+    "candidateName": "Terence K",
+    "meetingId": "uMDFDs5O3hSWo8rgrTxW",
+    "emailThreadId": "1a23099ab537e199",
+    "lastHandledTs": "1796114174.681599"
   }
 ]

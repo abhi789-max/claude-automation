@@ -1529,6 +1529,17 @@
         "Sheryl: Explore the Claude/WhatsApp outreach automation for rejected lead-engineer applicants (feasibility/bandwidth)"
       ],
       "conversationHighlight": "Abhishek: with AI developments, automation/test candidates may hesitate or pull out late, so 'be highly prudent' and raise any yellow or red flag early."
+    },
+    {
+      "meetingTitle": "Sync :: Carousell <> Terence",
+      "type": "Candidate interview",
+      "emailThreadId": "1a23099ab537e199",
+      "discussionSummary": "Post-debrief closing call with Terence K (Sr. Mgr Corporate IT): relayed positive panel feedback (constructive point on proactively driving AI/automation transformation), positive ref check, decision pending Kelvin + Igor. Terence prefers Carousell among other offers; comp ask 25K on form, prefers 22.5K base, floor 21K + 2-month bonus. Abhishek to push 22.5K and revert in 1-2 days.",
+      "actionItems": [
+        "Abhishek: chase Kelvin + Igor for a final decision on Terence and get back to him within 1-2 days",
+        "Abhishek: put Terence's comp position (22.5K base preferred, 21K floor, + 2-month bonus) to Kelvin and bring back any negotiated number"
+      ],
+      "conversationHighlight": "Terence: \"Maybe we can start with a bare minimum of 21… I don't want to go too far from what you just mentioned.\""
     }
   ]
 }

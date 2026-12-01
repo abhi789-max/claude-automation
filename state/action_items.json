@@ -3409,7 +3409,7 @@
     "emailThreadId": "1a1f81ce5eee606f",
     "description": "Share Terence debrief notes with Kelvin and Igor in a separate channel",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-11-20T09:36:36Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3420,7 +3420,7 @@
     "emailThreadId": "1a1f81ce5eee606f",
     "description": "Re-gauge Terence's expectations (level/comp) and active interviews; report back to Kelvin",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-11-20T09:36:36Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3431,7 +3431,7 @@
     "emailThreadId": "1a1f81ce5eee606f",
     "description": "Quick sync next week to decide next step on Terence (Sr. Mgr Corp IT)",
     "owner": "Kelvin + Igor",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-11-20T09:36:36Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3442,7 +3442,7 @@
     "emailThreadId": "1a2121834cac4f6c",
     "description": "Give workshop attendees access to the shared artifact, using the email list Sarah shared in the Google Sheet",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-11-25T10:37:37Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3453,7 +3453,7 @@
     "emailThreadId": "1a2121834cac4f6c",
     "description": "Confirm who owns the people knowledge hub (head of People suggested)",
     "owner": "People leadership",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-11-25T10:37:37Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3464,7 +3464,7 @@
     "emailThreadId": "1a2121834cac4f6c",
     "description": "Work out how policies and information get fed into the people knowledge hub",
     "owner": "Workshop group",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-11-25T10:37:37Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3475,7 +3475,7 @@
     "emailThreadId": "1a22ac0c49f21b8e",
     "description": "Clear the ~39 pending recruiter screens (said 'I'll clear down them today')",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-11-30T05:36:04Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3486,7 +3486,7 @@
     "emailThreadId": "1a22ac0c49f21b8e",
     "description": "Bring LinkedIn details/costing structure to Nik for a decision (implied)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-11-30T05:36:04Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3497,7 +3497,7 @@
     "emailThreadId": "1a2300bbaee30922",
     "description": "Follow up on Nikhil Bajaj's take-home submission (shared 1 Dec, 3–5 days) and schedule the LLD round if it clears",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T05:36:00Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3508,7 +3508,7 @@
     "emailThreadId": "1a2300bbaee30922",
     "description": "Prepare the joining-bonus / recruiter-buffer position for Nikhil Bajaj (immediate joiner who asked about it) ahead of the offer stage",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T05:36:00Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3519,7 +3519,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Get Nick's detailed feedback on Shannon (SPM) logged and close the loop on the escalation to Chung",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3530,7 +3530,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Chase Adika (out sick) for feedback on Ashish and the other SPM candidate",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3541,7 +3541,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Confirm the 2-day office arrangement for the SEO contract role with management, then close the role",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3552,7 +3552,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Check with Nicholas (loop in Abhishek if virtual) whether Indonesian Bahasa works for UX Researcher, then expand sourcing to Indonesia",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3563,7 +3563,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Check the budget for the UX Researcher role",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3574,7 +3574,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Follow up next Monday on row 78's Carousell test result and ask whether he's open to relocating to Malaysia",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3585,7 +3585,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Double-check that the screening questions copied over to the duplicated Senior Backend India posting",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3596,7 +3596,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Post the SRE job on the Carousell India careers page (Bangalore) with the Malaysia-office and relocation note",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3607,7 +3607,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Push more Senior Backend profiles from the prioritised companies (MakeMyTrip, Lenskart, Nykaa, Yatra, etc.)",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3618,7 +3618,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Decide on dropping Anuran (Automation Engineer) after he missed round one twice",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3629,7 +3629,7 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "15-20 minute session to review what was shared with Pattanaik and work out SRE JL banding with rough market figures",
     "owner": "Abhishek + Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3640,9 +3640,31 @@
     "emailThreadId": "1a2305e27b1d9308",
     "description": "Explore the Claude/WhatsApp outreach automation for rejected lead-engineer applicants (feasibility/bandwidth)",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-01T07:35:57Z",
     "nudgeThreadTs": "1796110572.450299",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 332,
+    "meetingTitle": "Sync :: Carousell <> Terence",
+    "emailThreadId": "1a23099ab537e199",
+    "description": "Chase Kelvin + Igor for a final decision on Terence (Sr. Mgr Corp IT) and get back to Terence within 1-2 days",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-01T08:36:27Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 333,
+    "meetingTitle": "Sync :: Carousell <> Terence",
+    "emailThreadId": "1a23099ab537e199",
+    "description": "Put Terence's comp position to Kelvin (prefers MYR 22.5K base, floor 21K, + 2-month bonus) and bring any negotiated number back to him",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-01T08:36:27Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
