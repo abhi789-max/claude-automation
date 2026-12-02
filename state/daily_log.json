@@ -1574,6 +1574,39 @@
         "Confirm Midhun Nair's exact notice period (~30 days, transcript unclear), current employer/title and whether his 9–12 span is direct reports"
       ],
       "conversationHighlight": "\"If you want 3X productivity from me, you have to enable me\" — Claude skill cut test-failure triage from ~3 days to a fraction, now centralised."
+    },
+    {
+      "meetingTitle": "Meeting Transcription",
+      "type": "Candidate interview",
+      "emailThreadId": "1a2352d894841d4d",
+      "discussionSummary": "Recruiter screen of Ganesh Narayanamurthy for Lead SWE (Pro Seller). 16 yrs cloud backend; built Oracle registration and device-policy services from scratch as tech lead; led team Codex AI-coding adoption; exited Oracle 14 Oct (restructuring + planned AI-engineer pivot). Immediate; ask ~75 LPA (60 fixed + 15 var). Generally positive.",
+      "actionItems": [
+        "Follow up on take-home",
+        "Confirm current comp and reconcile band quoted (60-65 base / ~75 max)"
+      ],
+      "conversationHighlight": "'I was actually already planning a transition to an AI engineer… I also led an adoption of the Codex AI coding.'"
+    },
+    {
+      "meetingTitle": "Meeting Transcription",
+      "type": "Candidate interview",
+      "emailThreadId": "1a2352d894841d4d",
+      "discussionSummary": "Recruiter screen of Shivam Ahuja for Lead SWE (Pro Seller). Mostly pitch; no background discussed. LWD 27 Sep (personal reasons), immediately available; last CTC 45 L fixed + 5 L ESOPs; no firm ask. Insufficient evidence; level calibration needed.",
+      "actionItems": [
+        "Send JD + take-home and follow up",
+        "Confirm comp ask, last employer/title and level"
+      ],
+      "conversationHighlight": "Asked for the split between hands-on coding and team/task management in the role."
+    },
+    {
+      "meetingTitle": "Meeting Transcription",
+      "type": "Candidate interview",
+      "emailThreadId": "1a2352d894841d4d",
+      "discussionSummary": "Short recruiter screen of Nikhil Bindal (Paytm, Delhi) for Lead SWE (Pro Seller). Leaving due to product business wind-down/job risk + growth; 30-day notice; current CTC all fixed (figure not captured), no ask. Insufficient evidence.",
+      "actionItems": [
+        "Send JD + take-home and follow up",
+        "Capture current CTC figure and expectation"
+      ],
+      "conversationHighlight": "Asked how much of the LLD round can use AI — design himself then implement with AI, or end to end."
     }
   ]
 }
