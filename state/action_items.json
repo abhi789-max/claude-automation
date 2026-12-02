@@ -3708,7 +3708,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T05:37:00Z",
-    "nudgeThreadTs": "1796196944.852019",
+    "nudgeThreadTs": "1796211349.159519",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3719,7 +3719,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T05:37:00Z",
-    "nudgeThreadTs": "1796196944.852019",
+    "nudgeThreadTs": "1796211349.159519",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3730,8 +3730,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796211349.159519",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 340,
@@ -3741,8 +3741,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796211349.159519",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 341,
@@ -3752,8 +3752,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796211349.159519",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 342,
@@ -3763,8 +3763,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796211349.159519",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 343,
@@ -3774,8 +3774,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796211349.159519",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 344,
@@ -3785,7 +3785,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796211349.159519",
+    "nudgeChannelId": "D026A8WF8BY"
   }
 ]
