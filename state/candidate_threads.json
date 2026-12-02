@@ -408,5 +408,15 @@
     "meetingId": "C5bbz60X5yFKhDwhOEj3",
     "emailThreadId": "1a2300bbaee30922",
     "lastHandledTs": "1796124939.117719"
+  },
+  {
+    "threadTs": "1796189779.150099",
+    "channelId": "D026A8WF8BY",
+    "candidateName": "Midhun Nair",
+    "roleKey": "lead software engineer pro seller vertical autos home services seller tools pods",
+    "roleLabel": "Lead Software Engineer — Pro Seller vertical (Autos / Home Services / Seller Tools pods)",
+    "meetingId": "bqDav7ogs28j8LCpunfD",
+    "emailThreadId": "1a2352d894841d4d",
+    "lastHandledTs": "1796189779.150099"
   }
 ]

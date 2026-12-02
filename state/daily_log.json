@@ -1562,5 +1562,18 @@
       ],
       "conversationHighlight": "\"I'm not growing as much… I have to look out for some broader technical leadership sort of role.\""
     }
+  ],
+  "2026-12-02": [
+    {
+      "meetingTitle": "Meeting Transcription",
+      "type": "Candidate interview",
+      "emailThreadId": "1a2352d894841d4d",
+      "discussionSummary": "Recruiter screen with Midhun Nair (payments lead, B2B e-com, ~10 months) for Lead SE Pro Seller. Built a Claude test-failure triage skill now used org-wide; manages 9–12 today; ~69L base + 15% + USD110K RSUs; accepted ~80 LPA band; ~1-month notice. Generally positive (screen stage).",
+      "actionItems": [
+        "Follow up on Midhun Nair's take-home submission (shared 2 Dec, 3–5 days) and schedule the LLD round if it clears",
+        "Confirm Midhun Nair's exact notice period (~30 days, transcript unclear), current employer/title and whether his 9–12 span is direct reports"
+      ],
+      "conversationHighlight": "\"If you want 3X productivity from me, you have to enable me\" — Claude skill cut test-failure triage from ~3 days to a fraction, now centralised."
+    }
   ]
 }

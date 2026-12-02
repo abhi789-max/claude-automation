@@ -3699,5 +3699,27 @@
     "createdAt": "2026-12-01T11:36:00Z",
     "nudgeThreadTs": "1796124979.391259",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 337,
+    "meetingTitle": "Meeting Transcription (Midhun Nair screen)",
+    "emailThreadId": "1a2352d894841d4d",
+    "description": "Follow up on Midhun Nair's take-home submission (shared 2 Dec, 3–5 days) and schedule the LLD round if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-02T05:37:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 338,
+    "meetingTitle": "Meeting Transcription (Midhun Nair screen)",
+    "emailThreadId": "1a2352d894841d4d",
+    "description": "Confirm Midhun Nair's exact notice period (~30 days, transcript unclear), current employer/title and whether his 9–12 span is direct reports",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-02T05:37:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
