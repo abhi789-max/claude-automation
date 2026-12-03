@@ -3708,7 +3708,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T05:37:00Z",
-    "nudgeThreadTs": "1796211349.159519",
+    "nudgeThreadTs": "1796283420.929599",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3719,7 +3719,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T05:37:00Z",
-    "nudgeThreadTs": "1796211349.159519",
+    "nudgeThreadTs": "1796283420.929599",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3730,7 +3730,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796211349.159519",
+    "nudgeThreadTs": "1796283420.929599",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3741,7 +3741,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796211349.159519",
+    "nudgeThreadTs": "1796283420.929599",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3752,7 +3752,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796211349.159519",
+    "nudgeThreadTs": "1796283420.929599",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3763,7 +3763,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796211349.159519",
+    "nudgeThreadTs": "1796283420.929599",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3774,7 +3774,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796211349.159519",
+    "nudgeThreadTs": "1796283420.929599",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3785,7 +3785,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796211349.159519",
+    "nudgeThreadTs": "1796283420.929599",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3796,8 +3796,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T05:36:04Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796283420.929599",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 346,
@@ -3807,8 +3807,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T05:36:04Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796283420.929599",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 347,
@@ -3818,7 +3818,29 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T05:36:04Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796283420.929599",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 348,
+    "meetingTitle": "Meeting Transcription (Rishabh Chandel screen)",
+    "emailThreadId": "1a23a5870ba15619",
+    "description": "Follow up on Rishabh Chandel's take-home submission (shared 3 Dec, ~5 days) and schedule the LLD round if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-03T07:37:00Z",
+    "nudgeThreadTs": "1796283420.929599",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 349,
+    "meetingTitle": "Meeting Transcription (Rishabh Chandel screen)",
+    "emailThreadId": "1a23a5870ba15619",
+    "description": "Confirm Rishabh Chandel's total experience, Walmart level/title, team size and any formal mentoring/lead scope, and the status of his competing interviews",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-03T07:37:00Z",
+    "nudgeThreadTs": "1796283420.929599",
+    "nudgeChannelId": "D026A8WF8BY"
   }
 ]

@@ -1621,6 +1621,17 @@
         "Pin down Chintan's comp expectation, current employment status and notice"
       ],
       "conversationHighlight": "\"For the past year, I've been using purely Claude Code… essentially, I'm a prompt engineer now… would not coding anything count against me?\""
+    },
+    {
+      "meetingTitle": "Meeting Transcription (Rishabh Chandel screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a23a5870ba15619",
+      "discussionSummary": "Recruiter screen for Lead SE, Pro Seller vertical. Candidate walked through Walmart developer-portal migration (WordPress to ReadMe, removed ~2 days/week dev on-call toil), multi-region AWS failover, ReadMe-outage fallback and a personal log-debugging agent. Java/JS, no Go. Not employed since Oct 2026, immediate joiner, wants WFH from Kanpur. Last CTC ~55L; accepted ~70 LPA band. Recommendation: Mixed.",
+      "actionItems": [
+        "Follow up on Rishabh Chandel's take-home submission (shared 3 Dec, ~5 days) and schedule the LLD round if it clears",
+        "Confirm Rishabh Chandel's total experience, Walmart level/title, team size and any formal mentoring/lead scope, and the status of his competing interviews"
+      ],
+      "conversationHighlight": "'I and my team decided we need to move away from WordPress' — then trained tech writers to run doc syncs so developers had no manual portal effort."
     }
   ]
 }
