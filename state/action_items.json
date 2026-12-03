@@ -3842,5 +3842,27 @@
     "createdAt": "2026-12-03T07:37:00Z",
     "nudgeThreadTs": "1796283420.929599",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 350,
+    "meetingTitle": "Meeting Transcription (Arjun Gambhir screen)",
+    "emailThreadId": "1a23a5870ba15619",
+    "description": "Follow up on Arjun Gambhir's take-home submission (shared 3 Dec) and schedule the LLD round if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-03T10:37:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 351,
+    "meetingTitle": "Meeting Transcription (Arjun Gambhir screen)",
+    "emailThreadId": "1a23a5870ba15619",
+    "description": "Confirm Arjun Gambhir's current employer/title and experience, end-of-January relocation vs. start date, and whether ~76 L total really works vs. his ~85 L current",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-03T10:37:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]

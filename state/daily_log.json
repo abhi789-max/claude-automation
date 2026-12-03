@@ -1632,6 +1632,17 @@
         "Confirm Rishabh Chandel's total experience, Walmart level/title, team size and any formal mentoring/lead scope, and the status of his competing interviews"
       ],
       "conversationHighlight": "'I and my team decided we need to move away from WordPress' — then trained tech writers to run doc syncs so developers had no manual portal effort."
+    },
+    {
+      "meetingTitle": "Meeting Transcription (Arjun Gambhir screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a23a5870ba15619",
+      "discussionSummary": "Recruiter screen with Arjun Gambhir (Bangkok-based, ~7-8 months into current role, per Abhishek at Agoda) for Lead SWE, Pro Seller vertical. Mostly pitch; wants to move home to India ~end Jan for family reasons and work remote. 30-day notice; current ~85 L total (65 fixed + 20 variable); verbally OK with ~76 L structure. No technical depth collected. Recommendation: Insufficient evidence.",
+      "actionItems": [
+        "Follow up on Arjun Gambhir's take-home submission and schedule LLD round",
+        "Confirm Arjun's current employer/title/experience, relocation date vs start date, and comp acceptance (~76 L vs ~85 L current)"
+      ],
+      "conversationHighlight": "Arjun: location is 'the only concern' - family uncomfortable in Bangkok, so 'I have to go back home'; target end of January."
     }
   ]
 }
