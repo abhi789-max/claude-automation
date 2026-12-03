@@ -3708,7 +3708,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T05:37:00Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3719,7 +3719,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T05:37:00Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3730,7 +3730,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3741,7 +3741,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3752,7 +3752,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3763,7 +3763,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3774,7 +3774,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3785,7 +3785,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-02T10:37:28Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3796,7 +3796,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T05:36:04Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3807,7 +3807,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T05:36:04Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3818,7 +3818,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T05:36:04Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3829,7 +3829,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T07:37:00Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3840,7 +3840,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T07:37:00Z",
-    "nudgeThreadTs": "1796283420.929599",
+    "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -3851,8 +3851,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T10:37:00Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796297785.012819",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 351,
@@ -3862,7 +3862,29 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-03T10:37:00Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796297785.012819",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 352,
+    "meetingTitle": "Meeting Transcription (Nishtha Agarwal screen)",
+    "emailThreadId": "1a23a5870ba15619",
+    "description": "Share the JD, company info and take-home assignment with Nishtha Agarwal (Lead SWE, Pro Seller), and set a job alert for upcoming SSE roles",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-03T11:35:46Z",
+    "nudgeThreadTs": "1796297785.012819",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 353,
+    "meetingTitle": "Meeting Transcription (Nishtha Agarwal screen)",
+    "emailThreadId": "1a23a5870ba15619",
+    "description": "Reconnect with Nishtha Agarwal at the end of December or first week of January on whether she goes for Lead now or waits for an SSE opening; confirm her exact last CTC (~70 LPA fixed at Confido?)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-03T11:35:46Z",
+    "nudgeThreadTs": "1796297785.012819",
+    "nudgeChannelId": "D026A8WF8BY"
   }
 ]

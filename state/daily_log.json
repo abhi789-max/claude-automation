@@ -1643,6 +1643,17 @@
         "Confirm Arjun's current employer/title/experience, relocation date vs start date, and comp acceptance (~76 L vs ~85 L current)"
       ],
       "conversationHighlight": "Arjun: location is 'the only concern' - family uncomfortable in Bangkok, so 'I have to go back home'; target end of January."
+    },
+    {
+      "meetingTitle": "Meeting Transcription (Nishtha Agarwal screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a23a5870ba15619",
+      "discussionSummary": "Recruiter screen with Nishtha Agarwal (Bangalore; ex-Tokopedia Ads/marketing and data-governance platform; left Confido after ~4 months, involuntary) for Lead SWE, Pro Seller vertical. Both she and Abhishek read her as closer to SSE than Lead; PM/lead-scope round is her stated weak spot. Immediately available; last CTC ~70 LPA fixed (garbled), ~50 before; comp-flexible. Will reconnect end Dec/early Jan on Lead vs waiting for January SSE openings. Recommendation: Insufficient evidence for Lead.",
+      "actionItems": [
+        "Share the JD, company info and take-home assignment with Nishtha Agarwal (Lead SWE, Pro Seller), and set a job alert for upcoming SSE roles",
+        "Reconnect with Nishtha Agarwal at the end of December or first week of January on whether she goes for Lead now or waits for an SSE opening; confirm her exact last CTC (~70 LPA fixed at Confido?)"
+      ],
+      "conversationHighlight": "Nishtha: 'more looking for stability and a good company' — happy to start as SSE and 'eventually try and move to the lead position'."
     }
   ]
 }
