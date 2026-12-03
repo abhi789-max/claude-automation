@@ -1608,5 +1608,19 @@
       ],
       "conversationHighlight": "Asked how much of the LLD round can use AI — design himself then implement with AI, or end to end."
     }
+  ],
+  "2026-12-03": [
+    {
+      "meetingTitle": "Meeting Transcription (Chintan Gosalia screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a23a5870ba15619",
+      "discussionSummary": "Exploratory recruiter screen for Lead SE (Pro Seller vertical). Ex-Salesforce (~3 yrs similar lead role, 6 engineers, Go), Mumbai, wants remote. Past year 'purely Claude Code' — asked if not hand-coding counts against him. Last comp ~83L base/~1.2-1.25 Cr total vs quoted ~80 LPA (85-89 with sweeteners). Interviewing elsewhere; take-home over weekend. Recommendation: Insufficient evidence.",
+      "actionItems": [
+        "Send Chintan Gosalia the JD and take-home",
+        "Follow up on Chintan's take-home (targeting the weekend) and schedule the LLD round if it clears",
+        "Pin down Chintan's comp expectation, current employment status and notice"
+      ],
+      "conversationHighlight": "\"For the past year, I've been using purely Claude Code… essentially, I'm a prompt engineer now… would not coding anything count against me?\""
+    }
   ]
 }

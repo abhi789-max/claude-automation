@@ -3787,5 +3787,38 @@
     "createdAt": "2026-12-02T10:37:28Z",
     "nudgeThreadTs": "1796211349.159519",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 345,
+    "meetingTitle": "Meeting Transcription (Chintan Gosalia screen)",
+    "emailThreadId": "1a23a5870ba15619",
+    "description": "Send Chintan Gosalia the JD and take-home assignment (promised on the 3 Dec call)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-03T05:36:04Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 346,
+    "meetingTitle": "Meeting Transcription (Chintan Gosalia screen)",
+    "emailThreadId": "1a23a5870ba15619",
+    "description": "Follow up on Chintan Gosalia's take-home (he's targeting the weekend; he has a parallel take-home elsewhere) and schedule the LLD round if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-03T05:36:04Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 347,
+    "meetingTitle": "Meeting Transcription (Chintan Gosalia screen)",
+    "emailThreadId": "1a23a5870ba15619",
+    "description": "Pin down Chintan Gosalia's comp expectation (last ~83L base / ~1.2–1.25 Cr total vs. ~80 LPA quoted, up to ~85–89) and confirm his current employment status/notice",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-03T05:36:04Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
