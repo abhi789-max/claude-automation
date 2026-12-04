@@ -3886,5 +3886,27 @@
     "createdAt": "2026-12-03T11:35:46Z",
     "nudgeThreadTs": "1796297785.012819",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 354,
+    "meetingTitle": "Meeting Transcription (Hanish KSB screen)",
+    "emailThreadId": "1a23f75aae3dd01d",
+    "description": "Follow up on Hanish KSB's take-home submission (targeting Monday 7 Dec) and schedule the LLD round if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-04T05:36:15Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 355,
+    "meetingTitle": "Meeting Transcription (Hanish KSB screen)",
+    "emailThreadId": "1a23f75aae3dd01d",
+    "description": "Confirm Hanish KSB's exact notice period (30 vs 60 days), total experience, Go/stack, and unvested ESOP position; align on his 60 L base ask (top of band)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-04T05:36:15Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]

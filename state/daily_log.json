@@ -1655,5 +1655,18 @@
       ],
       "conversationHighlight": "Nishtha: 'more looking for stability and a good company' — happy to start as SSE and 'eventually try and move to the lead position'."
     }
+  ],
+  "2026-12-04": [
+    {
+      "meetingTitle": "Meeting Transcription (Hanish KSB screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a23f75aae3dd01d",
+      "discussionSummary": "Recruiter screen of Hanish KSB (Zeta SD3, ~4.5 yrs) for Lead SWE, Pro Seller vertical. Built a 0→1 centralized audit framework (~15k events/sec, 6 teams), SSO revamp (10x login latency, 3x fewer API calls), device-bound auth; mentors SD1/SD2/interns. Notice 30 or 60 days (unsure). Current 43L base + 10% var + ESOPs; asks 60L base (top of the 50–60 band). Recommendation: Generally positive.",
+      "actionItems": [
+        "Follow up on Hanish KSB's take-home (targeting Monday 7 Dec) and schedule the LLD round if it clears",
+        "Confirm Hanish KSB's exact notice period, total experience, Go/stack and the unvested ESOP position; align on the 60L base ask"
+      ],
+      "conversationHighlight": "Device-bound auth with per-device key pairs to block replay attacks; audit framework at ~15,000 events/sec across 6 teams."
+    }
   ]
 }
