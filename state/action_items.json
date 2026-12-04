@@ -3908,5 +3908,27 @@
     "createdAt": "2026-12-04T05:36:15Z",
     "nudgeThreadTs": "1796369706.922509",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 356,
+    "meetingTitle": "Meeting Transcription (Ankur Tripathi screen)",
+    "emailThreadId": "1a23f75aae3dd01d",
+    "description": "Share the take-home PDF with Ankur Tripathi, follow up on his submission (3–5 days), and schedule the LLD round if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-04T09:36:19Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 357,
+    "meetingTitle": "Meeting Transcription (Ankur Tripathi screen)",
+    "emailThreadId": "1a23f75aae3dd01d",
+    "description": "Get Ankur Tripathi's updated CV and confirm current employer, total experience, lead/people scope, and whether his 12 L one-time bonus has a clawback; align on fixed comp (65 L current vs 63.42 L quoted)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-04T09:36:19Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
