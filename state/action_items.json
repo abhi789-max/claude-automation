@@ -3895,8 +3895,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-04T05:36:15Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796369706.922509",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 355,
@@ -3906,7 +3906,7 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-04T05:36:15Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796369706.922509",
+    "nudgeChannelId": "D026A8WF8BY"
   }
 ]
