@@ -1496,7 +1496,7 @@
   {
     "threadTs": "1796628983.029359",
     "channelId": "D026A8WF8BY",
-    "meetingTitle": "Open action items check-in — 2026-12-07 (slot 1)",
+    "meetingTitle": "Open action items check-in \u2014 2026-12-07 (slot 1)",
     "type": "General internal meeting",
     "meetingId": null,
     "emailThreadId": null,
@@ -1519,5 +1519,14 @@
     "meetingId": "YqdgBJUQJ1RzRFCXDjHU",
     "emailThreadId": "1a24f88fb5986b1b",
     "lastHandledTs": "1796632530.358939"
+  },
+  {
+    "threadTs": "1796649319.032489",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Lookup: non-name message (salary band note)",
+    "type": "Unclear",
+    "meetingId": null,
+    "emailThreadId": null,
+    "lastHandledTs": "1796650517.029489"
   }
 ]
