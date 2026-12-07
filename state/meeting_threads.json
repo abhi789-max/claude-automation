@@ -1496,10 +1496,28 @@
   {
     "threadTs": "1796628983.029359",
     "channelId": "D026A8WF8BY",
-    "meetingTitle": "Open action items check-in \u2014 2026-12-07 (slot 1)",
+    "meetingTitle": "Open action items check-in — 2026-12-07 (slot 1)",
     "type": "General internal meeting",
     "meetingId": null,
     "emailThreadId": null,
     "lastHandledTs": "1796628983.029359"
+  },
+  {
+    "threadTs": "1796632526.081759",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Process Updates - Attendance Compulsory",
+    "type": "General internal meeting",
+    "meetingId": "5cPyc34bzEqUSc9PGU1y",
+    "emailThreadId": "1a24f720f10ff4a5",
+    "lastHandledTs": "1796632526.081759"
+  },
+  {
+    "threadTs": "1796632530.358939",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Team Cadence :: Preparation",
+    "type": "General internal meeting",
+    "meetingId": "YqdgBJUQJ1RzRFCXDjHU",
+    "emailThreadId": "1a24f88fb5986b1b",
+    "lastHandledTs": "1796632530.358939"
   }
 ]
