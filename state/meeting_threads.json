@@ -1483,5 +1483,14 @@
     "meetingId": "hUCvArZkzJikcJvW0gKd",
     "emailThreadId": "1a24ec8a8bc181f5",
     "lastHandledTs": "1796618125.211629"
+  },
+  {
+    "threadTs": "1796628962.879239",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Weekly Cadence",
+    "type": "General internal meeting",
+    "meetingId": "eHz1Q4eiPp6ewICQPSBK",
+    "emailThreadId": "1a24f5b33244b42b",
+    "lastHandledTs": "1796628962.879239"
   }
 ]
