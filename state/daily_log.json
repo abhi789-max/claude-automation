@@ -1679,5 +1679,17 @@
       ],
       "conversationHighlight": "'I am already on 65 fix' — pushback on the 63.42 L fixed quote; 2-week notice, can join in ~1 week."
     }
+  ],
+  "2026-12-07": [
+    {
+      "meetingTitle": "Abhishek & Nik - weekly catchup",
+      "type": "General internal meeting",
+      "emailThreadId": "1a24ec8a8bc181f5",
+      "discussionSummary": "Weekly hiring catch-up with Nikhil Datt (garbled transcript). Tech Lead (Pro Seller): comp comparison 74 vs 90 (74-75 L), candidate with yes from all sides, target close in 2-3 weeks; candidates must code on their own despite agentic coding shift. Data Scientist: ~18 at test assignment, 4 completed, 1 rejected. Tech Lead and Data Scientist flagged as the two critical roles; relocation bonus discussed.",
+      "actionItems": [
+        "Abhishek: Drive the Tech Lead (Pro Seller) role to close within ~2-3 weeks"
+      ],
+      "conversationHighlight": "Nikhil: 'tech lead or data scientists are the two critical ones'; Abhishek: 'Within the next 2 or 3 weeks, we will close this role.'"
+    }
   ]
 }
