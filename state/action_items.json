@@ -4159,8 +4159,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-08T08:36:02Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796729725.909999",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 379,
@@ -4170,8 +4170,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-08T08:36:02Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796729725.909999",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 380,
@@ -4181,8 +4181,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-08T09:36:30Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796729725.909999",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 381,
@@ -4192,8 +4192,8 @@
     "owner": "Abhishek",
     "status": "open",
     "createdAt": "2026-12-08T09:36:30Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796729725.909999",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 382,
@@ -4203,8 +4203,8 @@
     "owner": "Abhishek Gurani",
     "status": "open",
     "createdAt": "2026-12-08T10:36:15Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796729725.909999",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 383,
@@ -4214,7 +4214,7 @@
     "owner": "Vishnu Satheesan",
     "status": "open",
     "createdAt": "2026-12-08T10:36:15Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1796729725.909999",
+    "nudgeChannelId": "D026A8WF8BY"
   }
 ]
