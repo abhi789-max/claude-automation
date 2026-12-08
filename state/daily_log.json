@@ -1786,6 +1786,17 @@
         "Confirm Rajiv Sarkar's total experience, level at Yahoo, Go willingness, lead/mentoring history and reason for leaving; get a concrete comp expectation (~55 L fixed + 10% bonus current; 'whatever best you can offer')"
       ],
       "conversationHighlight": "\"I built a agentic thing… the triaging agent… it tries to give… the RCA of that particular alert… it is not 100 accurate.\""
+    },
+    {
+      "meetingTitle": "Meeting Transcription",
+      "type": "Candidate interview",
+      "emailThreadId": "1a254a19b799a764",
+      "discussionSummary": "Recruiter screen with Vishnu Satheesan (Groupon SDE-3, ~9.5 yrs, Java) for Lead Software Engineer, Pro Seller vertical. Mostly Carousell pitch/process; candidate described agentic builds (AI triage, Jira→code, PR agent) and leading Groupon's interactive seating-map project. 55 LPA current, ~60 ask, 45 days negotiable to 30. Recommendation: Insufficient evidence.",
+      "actionItems": [
+        "Abhishek Gurani: Share JD and take-home assignment with Vishnu Satheesan by email (Lead SE, Pro Seller)",
+        "Vishnu Satheesan: Vishnu Satheesan to submit take-home assignment (3–5 days)"
+      ],
+      "conversationHighlight": "\"I led the project to build the interactive seating map\": he replaced random seat assignment, which he called 'a very bad customer experience'."
     }
   ]
 }

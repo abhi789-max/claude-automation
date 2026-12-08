@@ -4194,5 +4194,27 @@
     "createdAt": "2026-12-08T09:36:30Z",
     "nudgeThreadTs": null,
     "nudgeChannelId": null
+  },
+  {
+    "seq": 382,
+    "meetingTitle": "Meeting Transcription",
+    "emailThreadId": "1a254a19b799a764",
+    "description": "Share JD and take-home assignment with Vishnu Satheesan by email (Lead SE, Pro Seller)",
+    "owner": "Abhishek Gurani",
+    "status": "open",
+    "createdAt": "2026-12-08T10:36:15Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 383,
+    "meetingTitle": "Meeting Transcription",
+    "emailThreadId": "1a254a19b799a764",
+    "description": "Vishnu Satheesan to submit take-home assignment (3–5 days)",
+    "owner": "Vishnu Satheesan",
+    "status": "open",
+    "createdAt": "2026-12-08T10:36:15Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
