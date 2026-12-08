@@ -1750,6 +1750,20 @@
         "Abhishek: Check comp ceiling for Yee Jet Tan for both SG placement and MY placement (MYR 14-16K ask) with the team and revert to the candidate on WhatsApp this week"
       ],
       "conversationHighlight": "\"Maybe the point is not to have a yes or no, but rather, what is the ceiling they can [offer]?\""
+    },
+    {
+      "meetingTitle": "Sync on SRE",
+      "type": "General internal meeting",
+      "emailThreadId": "1a2546f3a67012e9",
+      "discussionSummary": "Abhishek and Sheryl reviewed the Muda engineering/SRE salary banding sheet built on 2026 market data. Agreed: JL5 at 5–8 yrs and 16–20K; JL1 at 4–6K; JL2 at ~6–9K; JL7 lead typically 25–27, cap ~28, band to 30 for exceptional profiles. Principle: pay follows competency, and years are a floor, not a ceiling. Also covered: a second chance for Iskandar's referral candidate who failed round 1, moving onboarding to a single newcomer calendar invite, and Christine automating MyFutureJobs applications.",
+      "actionItems": [
+        "Abhishek: Update the banding sheet with what was agreed (JL5 at 5–8 yrs and 16–20K) and settle the JL6/JL7 experience ranges",
+        "Sheryl: Post in the group channel about Iskandar's referral candidate, and decide retake-round-1 vs round 2 with the KL panel",
+        "Sheryl: Switch new-hire onboarding to the single newcomer calendar invite (edit it for date changes), with no separate emails to BN/IT",
+        "Christine: Connect with Sheryl on automating MyFutureJobs applications",
+        "Abhishek: Set up a follow-up with Sheryl (the Sync on SRE call was cut short)"
+      ],
+      "conversationHighlight": "\"Banding isn't directly proportional to the years of experience. Banding is directly proportional to the competency they are bringing.\""
     }
   ]
 }

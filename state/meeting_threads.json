@@ -1496,7 +1496,7 @@
   {
     "threadTs": "1796628983.029359",
     "channelId": "D026A8WF8BY",
-    "meetingTitle": "Open action items check-in \u2014 2026-12-07 (slot 1)",
+    "meetingTitle": "Open action items check-in — 2026-12-07 (slot 1)",
     "type": "General internal meeting",
     "meetingId": null,
     "emailThreadId": null,
@@ -1528,5 +1528,32 @@
     "meetingId": null,
     "emailThreadId": null,
     "lastHandledTs": "1796650517.029489"
+  },
+  {
+    "threadTs": "1796715372.105619",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Sync on SRE",
+    "type": "General internal meeting",
+    "meetingId": "VTxIL77jkSpyfKpqBmtH",
+    "emailThreadId": "1a2546f3a67012e9",
+    "lastHandledTs": "1796715372.105619"
+  },
+  {
+    "threadTs": "1796643317.378599",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Open action items check-in — 2026-12-07 (slot 2)",
+    "type": "General internal meeting",
+    "meetingId": null,
+    "emailThreadId": null,
+    "lastHandledTs": "1796643317.378599"
+  },
+  {
+    "threadTs": "1796715401.841529",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Open action items check-in — 2026-12-08 (slot 1)",
+    "type": "General internal meeting",
+    "meetingId": null,
+    "emailThreadId": null,
+    "lastHandledTs": "1796715401.841529"
   }
 ]
