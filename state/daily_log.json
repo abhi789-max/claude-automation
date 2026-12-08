@@ -1775,6 +1775,17 @@
         "Confirm Randhir Kumar's hands-on depth, Go willingness, team size and level at 1mg, and his comp expectation vs band"
       ],
       "conversationHighlight": "\"I still pick user stories… 40 percent goes to people management… 30 goes into pure coding.\""
+    },
+    {
+      "meetingTitle": "Meeting Transcription (Rajiv Sarkar screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a254a19b799a764",
+      "discussionSummary": "Recruiter screen for Lead Software Engineer (Pro Seller vertical). Rajiv Sarkar is at Yahoo Finance in Bangalore (Screeners/Portfolios), in a 2-3 person IC team. His team built the 'Smart Screeners' NL feature, and he personally built the 'Turbo Triage' alert-RCA agent (Datadog/Rootly/Splunk/Grafana). Earlier he worked on Walmart's internal WMS. 30-day notice, ~55 L fixed + 10% bonus. No lead/mentoring evidence and no Go. Asked about job security. Recommendation: Insufficient evidence.",
+      "actionItems": [
+        "Send Rajiv Sarkar the JD and take-home assignment by email (promised on the call), follow up on his submission and schedule round 1 if it clears",
+        "Confirm Rajiv Sarkar's total experience, level at Yahoo, Go willingness, lead/mentoring history and reason for leaving; get a concrete comp expectation (~55 L fixed + 10% bonus current; 'whatever best you can offer')"
+      ],
+      "conversationHighlight": "\"I built a agentic thing… the triaging agent… it tries to give… the RCA of that particular alert… it is not 100 accurate.\""
     }
   ]
 }
