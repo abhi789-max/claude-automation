@@ -3893,7 +3893,7 @@
     "emailThreadId": "1a23f75aae3dd01d",
     "description": "Follow up on Hanish KSB's take-home submission (targeting Monday 7 Dec) and schedule the LLD round if it clears",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-04T05:36:15Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3904,7 +3904,7 @@
     "emailThreadId": "1a23f75aae3dd01d",
     "description": "Confirm Hanish KSB's exact notice period (30 vs 60 days), total experience, Go/stack, and unvested ESOP position; align on his 60 L base ask (top of band)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-04T05:36:15Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3915,7 +3915,7 @@
     "emailThreadId": "1a23f75aae3dd01d",
     "description": "Share the take-home PDF with Ankur Tripathi, follow up on his submission (3–5 days), and schedule the LLD round if it clears",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-04T09:36:19Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3926,7 +3926,7 @@
     "emailThreadId": "1a23f75aae3dd01d",
     "description": "Get Ankur Tripathi's updated CV and confirm current employer, total experience, lead/people scope, and whether his 12 L one-time bonus has a clawback; align on fixed comp (65 L current vs 63.42 L quoted)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-04T09:36:19Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3937,7 +3937,7 @@
     "emailThreadId": "1a24ec8a8bc181f5",
     "description": "Drive the Tech Lead (Pro Seller) role to close within ~2-3 weeks (per weekly catch-up with Nikhil)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T04:35:34.709753+00:00",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3948,7 +3948,7 @@
     "emailThreadId": "1a24f5b33244b42b",
     "description": "Chase Carousell backend reviewers on the take-home pending review since 1 Dec (Backend Lead candidate)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T07:36:15Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3959,7 +3959,7 @@
     "emailThreadId": "1a24f5b33244b42b",
     "description": "Send connection requests to Carsome/PropertyGuru QA automation profiles; ask Jyoti, Nikhil, Rayan to connect too (market mapping)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T07:36:15Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3970,7 +3970,7 @@
     "emailThreadId": "1a24f5b33244b42b",
     "description": "Check if the Hotstar backend candidate (applied to Carousell remote role) is open to the Muda Malaysia role; take him through if so",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T07:36:15Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3981,7 +3981,7 @@
     "emailThreadId": "1a24f5b33244b42b",
     "description": "Gauge how hands-on Mohit (ex-Naukri/Paytm) is — self-driven design/decomposition vs. mostly AI-agent coding",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T07:36:15Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -3992,7 +3992,7 @@
     "emailThreadId": "1a24f5b33244b42b",
     "description": "Targeted Lazada/Zalora SRE search for background + comp data points",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T07:36:15Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4003,7 +4003,7 @@
     "emailThreadId": "1a24f5b33244b42b",
     "description": "Proceed with SEO offer to Priyanka (Edward as backup)",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T07:36:15Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4014,7 +4014,7 @@
     "emailThreadId": "1a24f5b33244b42b",
     "description": "Put GL experience/comp banding into a sheet; reconnect today/tomorrow to finish SRE benchmarking",
     "owner": "Sheryl/Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T07:36:15Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4025,7 +4025,7 @@
     "emailThreadId": "1a24f720f10ff4a5",
     "description": "Build daily submitted/not-submitted pre-onboarding form report into the LOA TA channel (cross-check hr-offer@ mailbox), tagging the owning recruiter — rollout blocked until done",
     "owner": "Matthew",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T08:35:47Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4036,7 +4036,7 @@
     "emailThreadId": "1a24f720f10ff4a5",
     "description": "Get access to the hr-offer@ mailbox for the pre-onboarding automation",
     "owner": "Matthew",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T08:35:47Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4047,7 +4047,7 @@
     "emailThreadId": "1a24f720f10ff4a5",
     "description": "Share all pre-onboarding form links and email templates in the PS channel",
     "owner": "Matthew",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T08:35:47Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4058,7 +4058,7 @@
     "emailThreadId": "1a24f720f10ff4a5",
     "description": "Once Matthew confirms ready: update welcome email templates and name candidate folders with full legal name (Singapore pilot)",
     "owner": "TA recruiters (SG hiring)",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T08:35:47Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4069,7 +4069,7 @@
     "emailThreadId": "1a25056f69c29eae",
     "description": "Follow up on Sampriti Mitra's take-home submission (she plans to start Thursday/weekend; take-home PDF + JD shared on call) and schedule round 1 if it clears",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T12:36:30Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4080,7 +4080,7 @@
     "emailThreadId": "1a25056f69c29eae",
     "description": "Confirm Sampriti Mitra's total experience (~4–4.5 yrs?), current employer (likely Sumo Logic), ESOP value; align on her 30% hike ask vs ~70 L max fixed (81.66 L band max)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-07T12:36:30Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4091,7 +4091,7 @@
     "emailThreadId": "1a254183fe1f672c",
     "description": "Check the DS2 comp ceiling for Yee Jet Tan for both an SG placement (asks SGD 13–14.3K vs 5–6K band) and an MY placement (asks MYR 14–16K); confirm Mandarin level and online-assessment result; revert to the candidate on WhatsApp this week",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T05:50:00Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4102,7 +4102,7 @@
     "emailThreadId": "1a2546f3a67012e9",
     "description": "Update the banding sheet with what was agreed (JL5 at 5–8 yrs and 16–20K) and settle the JL6/JL7 experience ranges",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T07:36:24Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4113,7 +4113,7 @@
     "emailThreadId": "1a2546f3a67012e9",
     "description": "Post in the group channel about Iskandar's referral candidate, and decide retake-round-1 vs round 2 with the KL panel",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T07:36:24Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4124,7 +4124,7 @@
     "emailThreadId": "1a2546f3a67012e9",
     "description": "Switch new-hire onboarding to the single newcomer calendar invite (edit it for date changes), with no separate emails to BN/IT",
     "owner": "Sheryl",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T07:36:24Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4135,7 +4135,7 @@
     "emailThreadId": "1a2546f3a67012e9",
     "description": "Connect with Sheryl on automating MyFutureJobs applications",
     "owner": "Christine",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T07:36:24Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4146,9 +4146,31 @@
     "emailThreadId": "1a2546f3a67012e9",
     "description": "Set up a follow-up with Sheryl (the Sync on SRE call was cut short)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T07:36:24Z",
     "nudgeThreadTs": "1796715401.841529",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 378,
+    "meetingTitle": "Meeting Transcription (Randhir Kumar screen)",
+    "emailThreadId": "1a254a19b799a764",
+    "description": "Follow up on Randhir Kumar's take-home LLD submission (shared 8 Dec, 3–5 days) and schedule round 1 if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-08T08:36:02Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 379,
+    "meetingTitle": "Meeting Transcription (Randhir Kumar screen)",
+    "emailThreadId": "1a254a19b799a764",
+    "description": "Confirm Randhir Kumar's hands-on coding depth, Go willingness, team size/level at Tata 1mg, and a concrete comp expectation (51.5 L fixed / ~58 L total current; said he'll accept whatever is offered)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-08T08:36:02Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]

@@ -1764,6 +1764,17 @@
         "Abhishek: Set up a follow-up with Sheryl (the Sync on SRE call was cut short)"
       ],
       "conversationHighlight": "\"Banding isn't directly proportional to the years of experience. Banding is directly proportional to the competency they are bringing.\""
+    },
+    {
+      "meetingTitle": "Meeting Transcription (Randhir Kumar screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a254a19b799a764",
+      "discussionSummary": "Recruiter screen for Lead Software Engineer (Pro Seller vertical). Randhir Kumar is an EM at Tata 1mg (B2B corporate health) with ~15 yrs in Java/Spring/Python and a strong observability focus. His area has been in maintenance mode for 3-4 months. Immediate availability, ~58 L current (51.5 fixed), will accept the offer. Thin technical evidence. Recommendation: Insufficient evidence.",
+      "actionItems": [
+        "Follow up on Randhir Kumar's take-home submission (3-5 days) and schedule round 1 if it clears",
+        "Confirm Randhir Kumar's hands-on depth, Go willingness, team size and level at 1mg, and his comp expectation vs band"
+      ],
+      "conversationHighlight": "\"I still pick user stories… 40 percent goes to people management… 30 goes into pure coding.\""
     }
   ]
 }

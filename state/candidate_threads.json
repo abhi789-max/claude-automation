@@ -528,5 +528,15 @@
     "meetingId": "ab6kDZZXW3YnLjw1tXka",
     "emailThreadId": "1a254183fe1f672c",
     "lastHandledTs": "1796708157.393269"
+  },
+  {
+    "threadTs": "1796718935.462649",
+    "channelId": "D026A8WF8BY",
+    "candidateName": "Randhir Kumar",
+    "roleKey": "lead software engineer pro seller vertical autos home services seller tools pods",
+    "roleLabel": "Lead Software Engineer — Pro Seller vertical (Autos / Home Services / Seller Tools pods)",
+    "meetingId": "T03TDa7hxyCKo9maD03y",
+    "emailThreadId": "1a254a19b799a764",
+    "lastHandledTs": "1796718948.624609"
   }
 ]
