@@ -4315,5 +4315,38 @@
     "createdAt": "2026-12-09T09:36:00Z",
     "nudgeThreadTs": null,
     "nudgeChannelId": null
+  },
+  {
+    "seq": 393,
+    "meetingTitle": "Meeting Transcription",
+    "emailThreadId": "1a259e36f6ce001d",
+    "description": "Re-send the DS2 JD to Xu Nuo (Aurora) and connect over WhatsApp",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-09T10:38:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 394,
+    "meetingTitle": "Meeting Transcription",
+    "emailThreadId": "1a259e36f6ce001d",
+    "description": "Confirm availability for in-person R1/R2 (next week, or after year-end leave)",
+    "owner": "Xu Nuo (Aurora)",
+    "status": "open",
+    "createdAt": "2026-12-09T10:38:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 395,
+    "meetingTitle": "Meeting Transcription",
+    "emailThreadId": "1a259e36f6ce001d",
+    "description": "Block DS interviewer slots for Xu Nuo's R1/R2 once timing is confirmed",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-09T10:38:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]

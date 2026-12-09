@@ -1826,6 +1826,18 @@
         "Everyone: read deck and DM Sarah questions on how current work maps to new model"
       ],
       "conversationHighlight": "Market People Partner will own hiring end-to-end (sourcing to day one); agents to take admin and outbound sourcing; Su Lin pushed 'no safety net' cutover on 1 Jan."
+    },
+    {
+      "meetingTitle": "Meeting Transcription",
+      "type": "Candidate interview",
+      "emailThreadId": "1a259e36f6ce001d",
+      "discussionSummary": "Recruiter exploratory call with Xu Nuo ('Aurora'), an SG-PR data scientist (~2.5-3 yrs incl. internship at a port operator; NUS grad, part-time NUS DS/ML master's) for the Data Scientist 2 (L3) seller-side ML seat under Shannon. Covered Carousell pitch, role scope, and the 3-4 round loop. Candidate described a multilingual procurement-category model (translate -> embeddings -> cosine similarity), an LLM customs-document extraction pipeline (EN/ZH/RU/Tamil, Azure), and vendor-tool agentic work (Copilot Studio, Databricks). No search/recs/DL depth surfaced. 2-month notice; on leave at year-end, wants prep time for in-person coding; comp reportedly already aligned. Recommendation: Mixed.",
+      "actionItems": [
+        "Abhishek: re-send JD and connect on WhatsApp",
+        "Xu Nuo: confirm availability for in-person R1/R2 (next week or after year-end leave)",
+        "Abhishek: block interviewer slots for R1/R2 once timing is confirmed"
+      ],
+      "conversationHighlight": "Candidate volunteered an ownership boundary on agentic work ('we don't build it from scratch' — vendor modules wired together) and admitted needing prep for unassisted coding because 'now we are doing vibe coding a lot'."
     }
   ]
 }
