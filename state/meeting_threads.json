@@ -1573,5 +1573,14 @@
     "meetingId": null,
     "emailThreadId": null,
     "lastHandledTs": "1796801703.166209"
+  },
+  {
+    "threadTs": "1796808929.207709",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Monthly People Team Sync - AI Experiments and Learning",
+    "type": "General internal meeting",
+    "meetingId": "2gYegLoFMjHd2DN6GISs",
+    "emailThreadId": "1a25a113a2d00692",
+    "lastHandledTs": "1796808929.207709"
   }
 ]

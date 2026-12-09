@@ -4249,5 +4249,71 @@
     "createdAt": "2026-12-09T08:37:00Z",
     "nudgeThreadTs": null,
     "nudgeChannelId": null
+  },
+  {
+    "seq": 387,
+    "meetingTitle": "Monthly People Team Sync - AI Experiments and Learning",
+    "emailThreadId": "1a25a113a2d00692",
+    "description": "Share the People team org-model deck for reading",
+    "owner": "Sarah Ho",
+    "status": "open",
+    "createdAt": "2026-12-09T09:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 388,
+    "meetingTitle": "Monthly People Team Sync - AI Experiments and Learning",
+    "emailThreadId": "1a25a113a2d00692",
+    "description": "Hold 1:1 conversations with each People team member over the next two weeks and collect feedback",
+    "owner": "Sarah Ho",
+    "status": "open",
+    "createdAt": "2026-12-09T09:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 389,
+    "meetingTitle": "Monthly People Team Sync - AI Experiments and Learning",
+    "emailThreadId": "1a25a113a2d00692",
+    "description": "Share next version of org chart with names before end of year",
+    "owner": "Sarah Ho",
+    "status": "open",
+    "createdAt": "2026-12-09T09:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 390,
+    "meetingTitle": "Monthly People Team Sync - AI Experiments and Learning",
+    "emailThreadId": "1a25a113a2d00692",
+    "description": "Form a small committee to plan the transition step by step",
+    "owner": "Sarah Ho",
+    "status": "open",
+    "createdAt": "2026-12-09T09:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 391,
+    "meetingTitle": "Monthly People Team Sync - AI Experiments and Learning",
+    "emailThreadId": "1a25a113a2d00692",
+    "description": "Talk with Nick to deconflict Ryan's work",
+    "owner": "Sarah Ho",
+    "status": "open",
+    "createdAt": "2026-12-09T09:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 392,
+    "meetingTitle": "Monthly People Team Sync - AI Experiments and Learning",
+    "emailThreadId": "1a25a113a2d00692",
+    "description": "Read the deck and DM Sarah with questions on how current TA work maps to the new pillars (esp. tech/senior hiring ownership after 1 Jan)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-09T09:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]

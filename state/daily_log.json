@@ -1811,6 +1811,21 @@
         "Abhishek: Confirm Abhinav Gangwar's total experience, level/team size at PropertyGuru, Go willingness, reason for leaving, whether the 60-day notice can be shortened, and his own comp expectation (~83 L current; stretch shared ~88–93 L)"
       ],
       "conversationHighlight": "\"Most of my projects… I have handled mostly end to end, involving multiple teams… not just technical teams rather non-tech stakeholders as well.\""
+    },
+    {
+      "meetingTitle": "Monthly People Team Sync - AI Experiments and Learning",
+      "type": "General internal meeting",
+      "emailThreadId": "1a25a113a2d00692",
+      "discussionSummary": "Sarah Ho presented the new People team operating model: three pillars (Function People Partners + domain expertise; Local Market People Partners owning end-to-end employee lifecycle incl. hiring; Internal People Tech Builders for guardrails/agents/HRIS). Effective 1 Jan 2027 with phased handover; competence expected by end of June 2027. Tech/senior recruitment still needs TA domain expertise.",
+      "actionItems": [
+        "Sarah Ho: share the deck for reading",
+        "Sarah Ho: 1:1 conversations with each team member over next two weeks to collect feedback",
+        "Sarah Ho: share next version of org chart with names before year-end",
+        "Sarah Ho: form small committee to plan transition step by step",
+        "Sarah Ho: talk with Nick to deconflict Ryan's work",
+        "Everyone: read deck and DM Sarah questions on how current work maps to new model"
+      ],
+      "conversationHighlight": "Market People Partner will own hiring end-to-end (sourcing to day one); agents to take admin and outbound sourcing; Su Lin pushed 'no safety net' cutover on 1 Jan."
     }
   ]
 }
