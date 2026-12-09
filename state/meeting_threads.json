@@ -1496,7 +1496,7 @@
   {
     "threadTs": "1796628983.029359",
     "channelId": "D026A8WF8BY",
-    "meetingTitle": "Open action items check-in — 2026-12-07 (slot 1)",
+    "meetingTitle": "Open action items check-in \u2014 2026-12-07 (slot 1)",
     "type": "General internal meeting",
     "meetingId": null,
     "emailThreadId": null,
@@ -1541,7 +1541,7 @@
   {
     "threadTs": "1796643317.378599",
     "channelId": "D026A8WF8BY",
-    "meetingTitle": "Open action items check-in — 2026-12-07 (slot 2)",
+    "meetingTitle": "Open action items check-in \u2014 2026-12-07 (slot 2)",
     "type": "General internal meeting",
     "meetingId": null,
     "emailThreadId": null,
@@ -1550,7 +1550,7 @@
   {
     "threadTs": "1796715401.841529",
     "channelId": "D026A8WF8BY",
-    "meetingTitle": "Open action items check-in — 2026-12-08 (slot 1)",
+    "meetingTitle": "Open action items check-in \u2014 2026-12-08 (slot 1)",
     "type": "General internal meeting",
     "meetingId": null,
     "emailThreadId": null,
@@ -1559,7 +1559,7 @@
   {
     "threadTs": "1796729725.909999",
     "channelId": "D026A8WF8BY",
-    "meetingTitle": "Open action items check-in — 2026-12-08 (slot 2)",
+    "meetingTitle": "Open action items check-in \u2014 2026-12-08 (slot 2)",
     "type": "General internal meeting",
     "meetingId": null,
     "emailThreadId": null,
@@ -1568,7 +1568,7 @@
   {
     "threadTs": "1796801703.166209",
     "channelId": "D026A8WF8BY",
-    "meetingTitle": "Open action items check-in — 2026-12-09 (slot 1)",
+    "meetingTitle": "Open action items check-in \u2014 2026-12-09 (slot 1)",
     "type": "General internal meeting",
     "meetingId": null,
     "emailThreadId": null,
@@ -1582,5 +1582,23 @@
     "meetingId": "2gYegLoFMjHd2DN6GISs",
     "emailThreadId": "1a25a113a2d00692",
     "lastHandledTs": "1796808929.207709"
+  },
+  {
+    "threadTs": "1796816127.030139",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "POSH Awareness Session for India Employees",
+    "type": "General internal meeting",
+    "meetingId": "68dKrDY8cCsGQk7la1BE",
+    "emailThreadId": "1a25a715bf1323ca",
+    "lastHandledTs": "1796816127.030139"
+  },
+  {
+    "threadTs": "1796816152.843399",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Open action items check-in \u2014 2026-12-09 (slot 2)",
+    "type": "General internal meeting",
+    "meetingId": null,
+    "emailThreadId": null,
+    "lastHandledTs": "1796816152.843399"
   }
 ]
