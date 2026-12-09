@@ -1798,5 +1798,19 @@
       ],
       "conversationHighlight": "\"I led the project to build the interactive seating map\": he replaced random seat assignment, which he called 'a very bad customer experience'."
     }
+  ],
+  "2026-12-09": [
+    {
+      "meetingTitle": "Meeting Transcription",
+      "type": "Candidate interview",
+      "emailThreadId": "1a259e36f6ce001d",
+      "discussionSummary": "Recruiter exploratory call with Abhinav Gangwar (PropertyGuru since Jul 2023, platform/internal tooling, SEA classifieds) for Lead Software Engineer, Pro Seller vertical. Mostly Carousell pitch/process; candidate claimed end-to-end cross-squad delivery and stakeholder management; no technical depth surfaced. ~83 LPA current, 60-day notice (negotiable); Abhishek shared stretch of ~88–93 L. Take-home shared. Recommendation: Insufficient evidence.",
+      "actionItems": [
+        "Abhinav Gangwar: Abhinav Gangwar to submit the take-home assignment (3–5 days; will document any AI use)",
+        "Abhishek: Review Abhinav Gangwar's take-home on receipt and schedule round 1 (LLD) if it clears",
+        "Abhishek: Confirm Abhinav Gangwar's total experience, level/team size at PropertyGuru, Go willingness, reason for leaving, whether the 60-day notice can be shortened, and his own comp expectation (~83 L current; stretch shared ~88–93 L)"
+      ],
+      "conversationHighlight": "\"Most of my projects… I have handled mostly end to end, involving multiple teams… not just technical teams rather non-tech stakeholders as well.\""
+    }
   ]
 }

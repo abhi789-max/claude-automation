@@ -4216,5 +4216,38 @@
     "createdAt": "2026-12-08T10:36:15Z",
     "nudgeThreadTs": "1796801703.166209",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 384,
+    "meetingTitle": "Meeting Transcription (Abhinav Gangwar screen)",
+    "emailThreadId": "1a259e36f6ce001d",
+    "description": "Abhinav Gangwar to submit the take-home assignment (3–5 days; will document any AI use)",
+    "owner": "Abhinav Gangwar",
+    "status": "open",
+    "createdAt": "2026-12-09T08:37:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 385,
+    "meetingTitle": "Meeting Transcription (Abhinav Gangwar screen)",
+    "emailThreadId": "1a259e36f6ce001d",
+    "description": "Review Abhinav Gangwar's take-home on receipt and schedule round 1 (LLD) if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-09T08:37:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 386,
+    "meetingTitle": "Meeting Transcription (Abhinav Gangwar screen)",
+    "emailThreadId": "1a259e36f6ce001d",
+    "description": "Confirm Abhinav Gangwar's total experience, level/team size at PropertyGuru, Go willingness, reason for leaving, whether the 60-day notice can be shortened, and his own comp expectation (~83 L current; stretch shared ~88–93 L)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-09T08:37:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
