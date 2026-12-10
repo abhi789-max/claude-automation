@@ -4436,5 +4436,27 @@
     "createdAt": "2026-12-10T05:35:30Z",
     "nudgeThreadTs": "1796888136.940629",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 404,
+    "meetingTitle": "Meeting Transcription (Ying Mei \"Aaron\" DS2 screen)",
+    "emailThreadId": "1a25f254b3f9bfe7",
+    "description": "Reach out to Ying Mei (\"Aaron\") on WhatsApp or email to schedule DS2 round 1 (next week or the week after; they have many interviews next week)",
+    "owner": "Jyoti Mehta",
+    "status": "open",
+    "createdAt": "2026-12-10T09:56:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 405,
+    "meetingTitle": "Meeting Transcription (Ying Mei \"Aaron\" DS2 screen)",
+    "emailThreadId": "1a25f254b3f9bfe7",
+    "description": "Confirm Ying Mei's (\"Aaron\") total experience and level, Mercedes-Benz tenure and team, current comp currency (~6K, likely MYR) and competing processes (one SG offer at ~SGD 6.5K)",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-10T09:56:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]

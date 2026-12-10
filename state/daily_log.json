@@ -1877,6 +1877,17 @@
         "Kristin: connect with Abhishek on upcoming India/Philippines search"
       ],
       "conversationHighlight": "Kristin: 'please guys, try to use all the automation that we have. Don't try and reinvent your wheels.'"
+    },
+    {
+      "meetingTitle": "Meeting Transcription",
+      "type": "Candidate interview",
+      "emailThreadId": "1a25f254b3f9bfe7",
+      "discussionSummary": "Recruiter screen with Ying Mei (\"Aaron\") for Data Scientist 2 (Shannon, SG). Mercedes-Benz (Malaysia) AI engineer who built an agentic content-compliance workflow; no work experience in search, recs or deep learning (hobby projects only). 1-month notice, needs an EP, current ~6K (likely MYR), competing SGD 6.5K; aligned with SGD 6–7K base + 2-month bonus. Recommendation: Generally negative on role fit so far.",
+      "actionItems": [
+        "Jyoti: reach out on WhatsApp or email to schedule R1 (next week or the week after)",
+        "Abhishek: confirm total experience and level, Mercedes tenure and team, current comp currency, and competing processes"
+      ],
+      "conversationHighlight": "\"To be honest, I don't have some direct experience\" (on ranking and recs). The main reason to move is that a Singapore visa \"will be easier\" than Malaysia."
     }
   ]
 }

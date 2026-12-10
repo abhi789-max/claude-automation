@@ -588,5 +588,15 @@
     "meetingId": "czhVxLKUkwZAwkWahLqz",
     "emailThreadId": "1a259e36f6ce001d",
     "postedAt": "2026-12-09T12:35:33Z"
+  },
+  {
+    "threadTs": "1796895345.277119",
+    "channelId": "D026A8WF8BY",
+    "roleKey": "data scientist 2",
+    "roleLabel": "Data Scientist 2 (L3) — seller-side ML, search & recs (Singapore, reports to Shannon)",
+    "candidateName": "Ying Mei (\"Aaron\")",
+    "meetingId": "HxtiHgynYlhktSRZrRRa",
+    "emailThreadId": "1a25f254b3f9bfe7",
+    "postedAt": "2026-12-10T09:55:45Z"
   }
 ]
