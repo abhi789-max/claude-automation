@@ -4392,5 +4392,49 @@
     "createdAt": "2026-12-09T12:35:59.026953Z",
     "nudgeThreadTs": null,
     "nudgeChannelId": null
+  },
+  {
+    "seq": 400,
+    "meetingTitle": "Weekly TA team catchup and updates",
+    "emailThreadId": "1a25e4e1d77e617b",
+    "description": "Move any hire documents from personal drives into the shared candidate folders, upload resumes, mark withdrawn candidates and tick joined hires in the new hire spreadsheet (compliance bot now flags weekly)",
+    "owner": "Abhishek Gurani (all recruiters)",
+    "status": "open",
+    "createdAt": "2026-12-10T05:35:30Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 401,
+    "meetingTitle": "Weekly TA team catchup and updates",
+    "emailThreadId": "1a25e4e1d77e617b",
+    "description": "Connect with Kristin on the upcoming India/Philippines search she flagged",
+    "owner": "Abhishek Gurani / Kristin",
+    "status": "open",
+    "createdAt": "2026-12-10T05:35:30Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 402,
+    "meetingTitle": "Weekly TA team catchup and updates",
+    "emailThreadId": "1a25e4e1d77e617b",
+    "description": "Announce final 2027 hire folder & file naming format (option 2 borderless, simplified date)",
+    "owner": "Rose Helena Vidia",
+    "status": "open",
+    "createdAt": "2026-12-10T05:35:30Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 403,
+    "meetingTitle": "Weekly TA team catchup and updates",
+    "emailThreadId": "1a25e4e1d77e617b",
+    "description": "Build reminder for unfilled reference-check forms + candidate email (cc recruiter) to complete within 3 days",
+    "owner": "Jyoti Mehta / Kristin",
+    "status": "open",
+    "createdAt": "2026-12-10T05:35:30Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]

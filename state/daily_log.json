@@ -1861,5 +1861,22 @@
       ],
       "conversationHighlight": "Asked whether all five rounds are eliminatory — only R1/R2 qualify, then full loop + debrief; comp expectation 'definitely' negotiable."
     }
+  ],
+  "2026-12-10": [
+    {
+      "meetingTitle": "Weekly TA team catchup and updates",
+      "type": "General internal meeting",
+      "emailThreadId": "1a25e4e1d77e617b",
+      "discussionSummary": "Last TA weekly of the year: compliance bot now flags missing hire docs weekly; new-hire spreadsheet discipline; Rose's 2027 borderless folder/file naming standard (option 2 chosen, Abhishek voted for it); reference checks standardised on SmartRecruiters stage + Jyoti's bot; next two syncs cancelled.",
+      "actionItems": [
+        "All recruiters (incl. Abhishek): move hire docs to shared candidate folders, upload resumes, mark withdrawn candidates, tick joined hires",
+        "Rose: announce final 2027 folder/file naming format (option 2, simplified date)",
+        "Jyoti: build reminder for unfilled reference-check forms",
+        "Kristin + Jyoti: candidate email (cc recruiter) to complete ref check within 3 days",
+        "Ryan/Sheryl/Dama/Karina: confirm switch to standard ref-check flow today",
+        "Kristin: connect with Abhishek on upcoming India/Philippines search"
+      ],
+      "conversationHighlight": "Kristin: 'please guys, try to use all the automation that we have. Don't try and reinvent your wheels.'"
+    }
   ]
 }
