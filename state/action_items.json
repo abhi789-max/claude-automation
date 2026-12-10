@@ -4458,5 +4458,27 @@
     "createdAt": "2026-12-10T09:56:00Z",
     "nudgeThreadTs": null,
     "nudgeChannelId": null
+  },
+  {
+    "seq": 406,
+    "meetingTitle": "Zhengxi Lin screen",
+    "emailThreadId": "1a25f254b3f9bfe7",
+    "description": "Have the coordinator reach out to Zhengxi Lin to schedule on-site R1/R2 next week (candidate prefers Friday)",
+    "owner": "Abhishek / coordinator",
+    "status": "open",
+    "createdAt": "2026-12-10T10:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 407,
+    "meetingTitle": "Zhengxi Lin screen",
+    "emailThreadId": "1a25f254b3f9bfe7",
+    "description": "Confirm Zhengxi Lin's work-pass status, total experience/level, reason for leaving, competing processes and comp expectation",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-10T10:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]

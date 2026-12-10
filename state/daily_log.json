@@ -1888,6 +1888,17 @@
         "Abhishek: confirm total experience and level, Mercedes tenure and team, current comp currency, and competing processes"
       ],
       "conversationHighlight": "\"To be honest, I don't have some direct experience\" (on ranking and recs). The main reason to move is that a Singapore visa \"will be easier\" than Malaysia."
+    },
+    {
+      "meetingTitle": "Meeting Transcription (Zhengxi Lin — DS2 screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a25f254b3f9bfe7",
+      "discussionSummary": "Recruiter screen for Data Scientist 2 (L3), Shannon's team. Candidate at Renesas(?) doing end-to-end edge-AI ML pipelines (sensor data → training → edge deployment) and an internal RAG tool for FAEs. Weak on search/ranking evaluation (rule-based). 1-month notice, ~SGD 6K base now; band 6.8–7.2K shared. Recommendation: Mixed.",
+      "actionItems": [
+        "Colleague to schedule on-site R1/R2 next week (candidate prefers Friday)",
+        "Confirm work-pass status, total experience/level, reason for leaving and comp expectation"
+      ],
+      "conversationHighlight": "Asked how they measured search quality, candidate described requirement-driven priority rules (user manuals first, app notes second) rather than retrieval metrics."
     }
   ]
 }

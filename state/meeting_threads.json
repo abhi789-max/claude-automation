@@ -1618,5 +1618,14 @@
     "meetingId": null,
     "emailThreadId": null,
     "lastHandledTs": "1796888136.940629"
+  },
+  {
+    "threadTs": "1796896104.425409",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Lookup: non-name message (code/ID string)",
+    "type": "Unclear",
+    "meetingId": null,
+    "emailThreadId": null,
+    "lastHandledTs": "1796898964.719399"
   }
 ]

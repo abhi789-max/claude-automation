@@ -598,5 +598,15 @@
     "meetingId": "HxtiHgynYlhktSRZrRRa",
     "emailThreadId": "1a25f254b3f9bfe7",
     "postedAt": "2026-12-10T09:55:45Z"
+  },
+  {
+    "threadTs": "1796898950.777639",
+    "channelId": "D026A8WF8BY",
+    "roleKey": "data scientist 2",
+    "roleLabel": "Data Scientist 2 (L3) — seller-side ML, search & recs (Singapore, reports to Shannon)",
+    "candidateName": "Zhengxi Lin",
+    "meetingId": "g2fBTa5f5tKXaixtvrrp",
+    "emailThreadId": "1a25f254b3f9bfe7",
+    "postedAt": "2026-12-10T10:35:50Z"
   }
 ]
