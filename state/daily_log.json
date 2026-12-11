@@ -1900,5 +1900,19 @@
       ],
       "conversationHighlight": "Asked how they measured search quality, candidate described requirement-driven priority rules (user manuals first, app notes second) rather than retrieval metrics."
     }
+  ],
+  "2026-12-11": [
+    {
+      "meetingTitle": "Meeting Transcription (Krishan screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a263b921e90eb87",
+      "discussionSummary": "Recruiter exploratory screen with Krishan (Paytm, Noida) for Lead SE, Pro Seller vertical. Mostly Carousell pitch, role scope and 5-round process. Candidate flagged Java/Python background vs Go; 60-day notice; ~62L total CTC (55-56 fixed + RSUs), expects >=20-25% on total, flexible structure. Take-home already shared; will submit over weekend. Recommendation: Insufficient evidence.",
+      "actionItems": [
+        "Krishan: Krishan to submit the take-home assignment (planned over the weekend of 12–13 Dec)",
+        "Abhishek: Review Krishan's take-home on receipt and schedule R1 (LLD) if it clears",
+        "Abhishek: Confirm Krishan's Paytm team/systems owned, total experience/level, lead/mentoring span, reason for leaving, competing processes and RSU details"
+      ],
+      "conversationHighlight": "\"I have primarily worked on Java and python throughout my career… but I don't see that as an issue in today's world with the help of AI.\""
+    }
   ]
 }

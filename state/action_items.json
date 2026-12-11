@@ -4480,5 +4480,38 @@
     "createdAt": "2026-12-10T10:36:00Z",
     "nudgeThreadTs": "1796902531.021719",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 408,
+    "meetingTitle": "Meeting Transcription (Krishan screen)",
+    "emailThreadId": "1a263b921e90eb87",
+    "description": "Krishan to submit the take-home assignment (planned over the weekend of 12–13 Dec)",
+    "owner": "Krishan",
+    "status": "open",
+    "createdAt": "2026-12-11T06:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 409,
+    "meetingTitle": "Meeting Transcription (Krishan screen)",
+    "emailThreadId": "1a263b921e90eb87",
+    "description": "Review Krishan's take-home on receipt and schedule R1 (LLD) if it clears",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-11T06:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 410,
+    "meetingTitle": "Meeting Transcription (Krishan screen)",
+    "emailThreadId": "1a263b921e90eb87",
+    "description": "Confirm Krishan's Paytm team/systems owned, total experience/level, lead/mentoring span, reason for leaving, competing processes and RSU details",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-11T06:36:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
