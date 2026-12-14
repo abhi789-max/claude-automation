@@ -1,6 +1,6 @@
 # Ad Ops & Paid Media Marketing Lead (Southeast Asia) — Sourcing Plan
 
-Prepared 14 Dec 2026 · Markets: India, Malaysia, Philippines · Status: plan ready, LinkedIn steps not started
+Prepared 14 Dec 2026 · Markets: India, Malaysia, Philippines (India-based remote covering SEA is OK) · Hiring manager: Vishal · Status: plan and tracker ready, LinkedIn steps not started
 
 ## 1. JD analysis
 
@@ -144,12 +144,13 @@ Keywords:
 - 12+ yrs at Director level with no hands-on signal → flag as likely over-levelled.
 
 ## 7. Project and tracker
-- Proposed Recruiter project: **Ad Ops & Paid Media Marketing Lead | India, Malaysia, Philippines | 2026** *(pending confirmation, see open questions)*
-- Tracker template (from "SPM, Marketplace" › Pool): Name/Profile Link · Heading/SubHeading in LI · Designation · Company · Candidate Status · Current Location · [HM] Feedback · TA Feedback
+- Recruiter project (one, covering all three countries): **Ad Ops & Paid Media Marketing Lead | India, Malaysia, Philippines | 2026**
+- Tracker: [Ad Ops & Paid Media Marketing Lead](https://docs.google.com/spreadsheets/d/1vQ5gDKjXFBo8W8_1ab8uO6HKurZxUdGNGZlk8tfuY_Y/edit), a new sheet that copies the "SPM, Marketplace" layout
+  - Pool: Name/Profile Link · Heading/SubHeading in LI · Designation · Company · Candidate Status · Current Location · Vishal's Feedback · TA Feedback
+  - Pipeline: Name/Profile Link · Designation · Company · Candidate Status · Current Location · Current Status
+  - Match score goes in TA Feedback (e.g. "82 Strong Match: <reason>"), because the template has no score column. Vishal's Feedback is left blank for Vishal.
+  - Candidate Status uses the template values (Open to Work / Passive). Current Location uses country codes (IN / MY / PH).
 
-## 8. Open questions
-1. Sample profile content (paste or PDF).
-2. Base location: is the hire based in MY/PH, or is India-based remote for SEA acceptable?
-3. Tracker: new tab, new copy, or a new sheet? Where should the match score go, given the template has no score column?
-4. Hiring manager's name for the feedback column.
-5. One project covering all three countries, or one per country?
+## 8. Open items
+1. Sample profile content (paste or PDF) for the benchmark.
+2. Optional: approve a separate "Match Score" column if you'd rather not put scores in TA Feedback.
