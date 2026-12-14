@@ -4513,5 +4513,38 @@
     "createdAt": "2026-12-11T06:36:00Z",
     "nudgeThreadTs": "1797161715.508809",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 411,
+    "meetingTitle": "Abhishek & Nik - weekly catchup",
+    "emailThreadId": "1a272d530c7914e9",
+    "description": "Start confidential candidate pipelining for the India / Malaysia / Philippines search",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-14T05:40:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 412,
+    "meetingTitle": "Abhishek & Nik - weekly catchup",
+    "emailThreadId": "1a272d530c7914e9",
+    "description": "Create the working group for the confidential 3-location search after seeing what Vishal comes up with",
+    "owner": "Abhishek",
+    "status": "open",
+    "createdAt": "2026-12-14T05:40:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 413,
+    "meetingTitle": "Abhishek & Nik - weekly catchup",
+    "emailThreadId": "1a272d530c7914e9",
+    "description": "Talk to the Taiwan/Malaysia-based candidate if he can be located",
+    "owner": "Nikhil Datt",
+    "status": "open",
+    "createdAt": "2026-12-14T05:40:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]

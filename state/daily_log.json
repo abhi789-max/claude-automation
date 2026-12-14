@@ -1914,5 +1914,19 @@
       ],
       "conversationHighlight": "\"I have primarily worked on Java and python throughout my career… but I don't see that as an issue in today's world with the help of AI.\""
     }
+  ],
+  "2026-12-14": [
+    {
+      "meetingTitle": "Abhishek & Nik - weekly catchup",
+      "type": "General internal meeting",
+      "emailThreadId": "1a272d530c7914e9",
+      "discussionSummary": "Weekly catchup with Nik (transcript largely garbled). Nik asked for confidential pipelining across India, Malaysia, Philippines; Abhishek updated that 3 of 4 reviewed candidates go into the interview loop (2 Singapore, 1 Malaysia, within/under budget), targeting close by end of December.",
+      "actionItems": [
+        "Abhishek: Start confidential pipelining for India / Malaysia / Philippines search",
+        "Abhishek: Create the working group after seeing what Vishal comes up with",
+        "Nik: Talk to the Taiwan/Malaysia-based candidate if located"
+      ],
+      "conversationHighlight": "\"So, just do a confidential pipelining for three locations India, Malaysia, ... Philippines.\" — Nikhil Datt"
+    }
   ]
 }
