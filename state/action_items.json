@@ -4157,7 +4157,7 @@
     "emailThreadId": "1a254a19b799a764",
     "description": "Follow up on Randhir Kumar's take-home LLD submission (shared 8 Dec, 3–5 days) and schedule round 1 if it clears",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T08:36:02Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4168,7 +4168,7 @@
     "emailThreadId": "1a254a19b799a764",
     "description": "Confirm Randhir Kumar's hands-on coding depth, Go willingness, team size/level at Tata 1mg, and a concrete comp expectation (51.5 L fixed / ~58 L total current; said he'll accept whatever is offered)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T08:36:02Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4179,7 +4179,7 @@
     "emailThreadId": "1a254a19b799a764",
     "description": "Send Rajiv Sarkar the JD and take-home assignment by email (promised on the call), follow up on his submission and schedule round 1 if it clears",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T09:36:30Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4190,7 +4190,7 @@
     "emailThreadId": "1a254a19b799a764",
     "description": "Confirm Rajiv Sarkar's total experience, level at Yahoo, Go willingness, lead/mentoring history and reason for leaving; get a concrete comp expectation (~55 L fixed + 10% bonus current; 'whatever best you can offer')",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T09:36:30Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4201,7 +4201,7 @@
     "emailThreadId": "1a254a19b799a764",
     "description": "Share JD and take-home assignment with Vishnu Satheesan by email (Lead SE, Pro Seller)",
     "owner": "Abhishek Gurani",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T10:36:15Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4212,7 +4212,7 @@
     "emailThreadId": "1a254a19b799a764",
     "description": "Vishnu Satheesan to submit take-home assignment (3–5 days)",
     "owner": "Vishnu Satheesan",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-08T10:36:15Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4223,7 +4223,7 @@
     "emailThreadId": "1a259e36f6ce001d",
     "description": "Abhinav Gangwar to submit the take-home assignment (3–5 days; will document any AI use)",
     "owner": "Abhinav Gangwar",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T08:37:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4234,7 +4234,7 @@
     "emailThreadId": "1a259e36f6ce001d",
     "description": "Review Abhinav Gangwar's take-home on receipt and schedule round 1 (LLD) if it clears",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T08:37:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4245,7 +4245,7 @@
     "emailThreadId": "1a259e36f6ce001d",
     "description": "Confirm Abhinav Gangwar's total experience, level/team size at PropertyGuru, Go willingness, reason for leaving, whether the 60-day notice can be shortened, and his own comp expectation (~83 L current; stretch shared ~88–93 L)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T08:37:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4256,7 +4256,7 @@
     "emailThreadId": "1a25a113a2d00692",
     "description": "Share the People team org-model deck for reading",
     "owner": "Sarah Ho",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T09:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4267,7 +4267,7 @@
     "emailThreadId": "1a25a113a2d00692",
     "description": "Hold 1:1 conversations with each People team member over the next two weeks and collect feedback",
     "owner": "Sarah Ho",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T09:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4278,7 +4278,7 @@
     "emailThreadId": "1a25a113a2d00692",
     "description": "Share next version of org chart with names before end of year",
     "owner": "Sarah Ho",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T09:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4289,7 +4289,7 @@
     "emailThreadId": "1a25a113a2d00692",
     "description": "Form a small committee to plan the transition step by step",
     "owner": "Sarah Ho",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T09:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4300,7 +4300,7 @@
     "emailThreadId": "1a25a113a2d00692",
     "description": "Talk with Nick to deconflict Ryan's work",
     "owner": "Sarah Ho",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T09:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4311,7 +4311,7 @@
     "emailThreadId": "1a25a113a2d00692",
     "description": "Read the deck and DM Sarah with questions on how current TA work maps to the new pillars (esp. tech/senior hiring ownership after 1 Jan)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T09:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4322,7 +4322,7 @@
     "emailThreadId": "1a259e36f6ce001d",
     "description": "Re-send the DS2 JD to Xu Nuo (Aurora) and connect over WhatsApp",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T10:38:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4333,7 +4333,7 @@
     "emailThreadId": "1a259e36f6ce001d",
     "description": "Confirm availability for in-person R1/R2 (next week, or after year-end leave)",
     "owner": "Xu Nuo (Aurora)",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T10:38:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4344,7 +4344,7 @@
     "emailThreadId": "1a259e36f6ce001d",
     "description": "Block DS interviewer slots for Xu Nuo's R1/R2 once timing is confirmed",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T10:38:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4355,7 +4355,7 @@
     "emailThreadId": "1a25a715bf1323ca",
     "description": "Read the updated POSH policy in the employee handbook (no attendees besides IC members had read it)",
     "owner": "All India employees (incl. Abhishek)",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T11:35:37.588649Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4366,7 +4366,7 @@
     "emailThreadId": "1a259e36f6ce001d",
     "description": "Abhishek to share the take-home assignment with Anil Gupta (promised on the call)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T12:35:59.026953Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4377,7 +4377,7 @@
     "emailThreadId": "1a259e36f6ce001d",
     "description": "Anil Gupta to submit the take-home (3–5 days)",
     "owner": "Anil Gupta",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T12:35:59.026953Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4388,7 +4388,7 @@
     "emailThreadId": "1a259e36f6ce001d",
     "description": "Review Anil Gupta's take-home and schedule R1 (LLD) if it clears; probe GoTo systems owned, Go depth, lead/mentoring scope and level",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-09T12:35:59.026953Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4399,7 +4399,7 @@
     "emailThreadId": "1a25e4e1d77e617b",
     "description": "Move any hire documents from personal drives into the shared candidate folders, upload resumes, mark withdrawn candidates and tick joined hires in the new hire spreadsheet (compliance bot now flags weekly)",
     "owner": "Abhishek Gurani (all recruiters)",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-10T05:35:30Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4410,7 +4410,7 @@
     "emailThreadId": "1a25e4e1d77e617b",
     "description": "Connect with Kristin on the upcoming India/Philippines search she flagged",
     "owner": "Abhishek Gurani / Kristin",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-10T05:35:30Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4421,7 +4421,7 @@
     "emailThreadId": "1a25e4e1d77e617b",
     "description": "Announce final 2027 hire folder & file naming format (option 2 borderless, simplified date)",
     "owner": "Rose Helena Vidia",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-10T05:35:30Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4432,7 +4432,7 @@
     "emailThreadId": "1a25e4e1d77e617b",
     "description": "Build reminder for unfilled reference-check forms + candidate email (cc recruiter) to complete within 3 days",
     "owner": "Jyoti Mehta / Kristin",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-10T05:35:30Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4443,7 +4443,7 @@
     "emailThreadId": "1a25f254b3f9bfe7",
     "description": "Reach out to Ying Mei (\"Aaron\") on WhatsApp or email to schedule DS2 round 1 (next week or the week after; they have many interviews next week)",
     "owner": "Jyoti Mehta",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-10T09:56:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4454,7 +4454,7 @@
     "emailThreadId": "1a25f254b3f9bfe7",
     "description": "Confirm Ying Mei's (\"Aaron\") total experience and level, Mercedes-Benz tenure and team, current comp currency (~6K, likely MYR) and competing processes (one SG offer at ~SGD 6.5K)",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-10T09:56:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4465,7 +4465,7 @@
     "emailThreadId": "1a25f254b3f9bfe7",
     "description": "Have the coordinator reach out to Zhengxi Lin to schedule on-site R1/R2 next week (candidate prefers Friday)",
     "owner": "Abhishek / coordinator",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-10T10:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4476,7 +4476,7 @@
     "emailThreadId": "1a25f254b3f9bfe7",
     "description": "Confirm Zhengxi Lin's work-pass status, total experience/level, reason for leaving, competing processes and comp expectation",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-10T10:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4487,7 +4487,7 @@
     "emailThreadId": "1a263b921e90eb87",
     "description": "Krishan to submit the take-home assignment (planned over the weekend of 12–13 Dec)",
     "owner": "Krishan",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-11T06:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4498,7 +4498,7 @@
     "emailThreadId": "1a263b921e90eb87",
     "description": "Review Krishan's take-home on receipt and schedule R1 (LLD) if it clears",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-11T06:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4509,7 +4509,7 @@
     "emailThreadId": "1a263b921e90eb87",
     "description": "Confirm Krishan's Paytm team/systems owned, total experience/level, lead/mentoring span, reason for leaving, competing processes and RSU details",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-11T06:36:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4520,7 +4520,7 @@
     "emailThreadId": "1a272d530c7914e9",
     "description": "Start confidential candidate pipelining for the India / Malaysia / Philippines search",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-14T05:40:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4531,7 +4531,7 @@
     "emailThreadId": "1a272d530c7914e9",
     "description": "Create the working group for the confidential 3-location search after seeing what Vishal comes up with",
     "owner": "Abhishek",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-14T05:40:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
@@ -4542,7 +4542,7 @@
     "emailThreadId": "1a272d530c7914e9",
     "description": "Talk to the Taiwan/Malaysia-based candidate if he can be located",
     "owner": "Nikhil Datt",
-    "status": "open",
+    "status": "done",
     "createdAt": "2026-12-14T05:40:00Z",
     "nudgeThreadTs": "1797248121.908469",
     "nudgeChannelId": "D026A8WF8BY"
