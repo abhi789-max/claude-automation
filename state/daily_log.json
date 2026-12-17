@@ -1951,5 +1951,29 @@
       ],
       "conversationHighlight": "\"The only person who really speaks on behalf of the people is you, everybody else speaks on behalf of the system.\" (Naveen)"
     }
+  ],
+  "2026-12-17": [
+    {
+      "meetingTitle": "Meeting Transcription (Jhamman Sharma \u2014 LSE Pro Seller screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a282c3e7a26c56b",
+      "discussionSummary": "Recruiter screen with ex-Paytm Jhamman Sharma for Lead Software Engineer (Pro Seller). Pitch/process plus his engineering philosophy (quality gates, observability, AI-SDLC tool 'Arc'). Immediate joiner; prev ~78 L total; Abhishek floated 80\u201383 L; possible over-level.",
+      "actionItems": [
+        "Jhamman to submit take-home by the weekend",
+        "Abhishek to get take-home reviewed early next week and continue comp discussion"
+      ],
+      "conversationHighlight": "'The problem statement is very, very important\u2026 not whether you're senior or lead.'"
+    },
+    {
+      "meetingTitle": "Meeting Transcription (Akash Sharma \u2014 LSE Pro Seller screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a282c3e7a26c56b",
+      "discussionSummary": "Recruiter screen with Gurgaon-based Akash Sharma for Lead Software Engineer (Pro Seller). Mostly pitch/process; resigned due to business uncertainty, ~1 week to join; 60 L fixed + ESOPs; comfortable with floated 70 L (60+10).",
+      "actionItems": [
+        "Abhishek to share take-home assignment + JD",
+        "Akash to complete take-home (3\u20135 days)"
+      ],
+      "conversationHighlight": "Asked the CTO whether to stay; told it would change within 6 months, so chose to move on."
+    }
   ]
 }
