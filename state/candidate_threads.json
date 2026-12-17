@@ -638,5 +638,15 @@
     "meetingId": "dL5SgAJXFP3Q5EggjTSz",
     "emailThreadId": "1a282c3e7a26c56b",
     "lastHandledTs": "1797493014.369809"
+  },
+  {
+    "threadTs": "1797503754.416429",
+    "channelId": "D026A8WF8BY",
+    "candidateName": "Abhishek Sharma",
+    "roleKey": "lead software engineer pro seller vertical autos home services seller tools pods",
+    "roleLabel": "Lead Software Engineer \u2014 Pro Seller vertical (Autos / Home Services / Seller Tools pods)",
+    "meetingId": "c2nOKG2VnnpGfL3jGatk",
+    "emailThreadId": "1a282c3e7a26c56b",
+    "lastHandledTs": "1797503754.416429"
   }
 ]

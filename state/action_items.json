@@ -4634,5 +4634,27 @@
     "createdAt": "2026-12-17T07:38:00Z",
     "nudgeThreadTs": "1797493046.904779",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 422,
+    "meetingTitle": "Meeting Transcription (Abhishek Sharma \u2014 LSE Pro Seller screen)",
+    "emailThreadId": "1a282c3e7a26c56b",
+    "description": "Complete LSE take-home assignment (shared on the call)",
+    "owner": "Abhishek Sharma",
+    "status": "open",
+    "createdAt": "2026-12-17T10:36:30Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 423,
+    "meetingTitle": "Meeting Transcription (Abhishek Sharma \u2014 LSE Pro Seller screen)",
+    "emailThreadId": "1a282c3e7a26c56b",
+    "description": "Review Abhishek Sharma's take-home, then kick off interviews; resolve comp gap (asks ~70 L fixed vs ~63 L stretch fixed) and confirm PF/CTC breakdown",
+    "owner": "Abhishek Gurani",
+    "status": "open",
+    "createdAt": "2026-12-17T10:36:30Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
