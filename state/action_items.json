@@ -4599,7 +4599,7 @@
     "owner": "Jhamman Sharma",
     "status": "open",
     "createdAt": "2026-12-17T07:38:00Z",
-    "nudgeThreadTs": "1797507328.486159",
+    "nudgeThreadTs": "1797579377.585769",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -4610,7 +4610,7 @@
     "owner": "Abhishek Gurani",
     "status": "open",
     "createdAt": "2026-12-17T07:38:00Z",
-    "nudgeThreadTs": "1797507328.486159",
+    "nudgeThreadTs": "1797579377.585769",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -4621,7 +4621,7 @@
     "owner": "Abhishek Gurani",
     "status": "open",
     "createdAt": "2026-12-17T07:38:00Z",
-    "nudgeThreadTs": "1797507328.486159",
+    "nudgeThreadTs": "1797579377.585769",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -4632,7 +4632,7 @@
     "owner": "Akash Sharma",
     "status": "open",
     "createdAt": "2026-12-17T07:38:00Z",
-    "nudgeThreadTs": "1797507328.486159",
+    "nudgeThreadTs": "1797579377.585769",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -4643,7 +4643,7 @@
     "owner": "Abhishek Sharma",
     "status": "open",
     "createdAt": "2026-12-17T10:36:30Z",
-    "nudgeThreadTs": "1797507328.486159",
+    "nudgeThreadTs": "1797579377.585769",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -4654,7 +4654,7 @@
     "owner": "Abhishek Gurani",
     "status": "open",
     "createdAt": "2026-12-17T10:36:30Z",
-    "nudgeThreadTs": "1797507328.486159",
+    "nudgeThreadTs": "1797579377.585769",
     "nudgeChannelId": "D026A8WF8BY"
   },
   {
@@ -4665,8 +4665,8 @@
     "owner": "Yogesh Pawaskar",
     "status": "open",
     "createdAt": "2026-12-18T06:35:55Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1797579377.585769",
+    "nudgeChannelId": "D026A8WF8BY"
   },
   {
     "seq": 425,
@@ -4676,7 +4676,29 @@
     "owner": "Abhishek Gurani",
     "status": "open",
     "createdAt": "2026-12-18T06:35:55Z",
-    "nudgeThreadTs": null,
-    "nudgeChannelId": null
+    "nudgeThreadTs": "1797579377.585769",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 426,
+    "meetingTitle": "Meeting Transcription (Vaibhav Rawat — LSE Pro Seller screen)",
+    "emailThreadId": "1a287c59c4c6d979",
+    "description": "Complete LSE take-home assignment (emailed; 3–5 days)",
+    "owner": "Vaibhav Rawat",
+    "status": "open",
+    "createdAt": "2026-12-18T07:36:00Z",
+    "nudgeThreadTs": "1797579377.585769",
+    "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 427,
+    "meetingTitle": "Meeting Transcription (Vaibhav Rawat — LSE Pro Seller screen)",
+    "emailThreadId": "1a287c59c4c6d979",
+    "description": "Review Vaibhav's take-home, then kick off interviews; confirm LinkedIn title/years, current employment status/paperwork timeline, and sanity-check ~$200k+RSU US comp vs ~80 L band",
+    "owner": "Abhishek Gurani",
+    "status": "open",
+    "createdAt": "2026-12-18T07:36:00Z",
+    "nudgeThreadTs": "1797579377.585769",
+    "nudgeChannelId": "D026A8WF8BY"
   }
 ]

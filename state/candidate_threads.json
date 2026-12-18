@@ -658,5 +658,15 @@
     "meetingId": "dTxCNdUgE4dP31dQV7H0",
     "emailThreadId": "1a287c59c4c6d979",
     "lastHandledTs": "1797575736.494309"
+  },
+  {
+    "threadTs": "1797579346.394449",
+    "channelId": "D026A8WF8BY",
+    "candidateName": "Vaibhav Rawat",
+    "roleKey": "lead software engineer pro seller vertical autos home services seller tools pods",
+    "roleLabel": "Lead Software Engineer, Pro Seller vertical (Autos / Home Services / Seller Tools pods)",
+    "meetingId": "AxltkHlSHaAk2uWT35G9",
+    "emailThreadId": "1a287c59c4c6d979",
+    "lastHandledTs": "1797579346.394449"
   }
 ]
