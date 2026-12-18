@@ -2009,6 +2009,29 @@
         "Abhishek Gurani: Review Vaibhav's take-home, then kick off interviews; confirm title/years at LinkedIn, current employment status/paperwork timeline, and sanity-check ~$200k+RSU US comp history vs ~80 L band"
       ],
       "conversationHighlight": "On ownership: the project also had \"compliance, historical database and stuff\" — he claimed only \"the two flows that I worked on.\""
+    },
+    {
+      "meetingTitle": "Abhishek / Sarah",
+      "type": "General internal meeting",
+      "emailThreadId": "1a2888a849dfffa8",
+      "discussionSummary": "Sarah Ho walked through the new 3-pillar People-team structure. Abhishek pushed back that he and Jyoti were confined to TA and listed the BP/rewards/market-research work he already does. Sarah agreed to add him under Talent Management/Succession Planning and proposed India country BP with Veena (solid line to Gene), plus Jyoti under Pillar 3 tooling. All pending Nick's alignment; Sarah to revert on Monday.",
+      "actionItems": [
+        "Sarah: align revised structure (AJ succession planning + India country BP; Jyoti placement) with Nick",
+        "Sarah: come back to Abhishek on Monday",
+        "Sarah: finalise and show the updated structure to the team by next Wednesday"
+      ],
+      "conversationHighlight": "Sarah: 'I was so worried… what if AJ just wants to do recruitment all his life… this is such a good surprise.'"
+    },
+    {
+      "meetingTitle": "Meeting Transcription (Aabhas Jain — LSE Pro Seller screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a287c59c4c6d979",
+      "discussionSummary": "14-min recruiter screen for Lead SE Pro Seller. Ex-Salesforce (likely; left end of May), then ran his own finance-copilot venture for ~6 months, shut down in Nov over licensing cost. Immediately available. Last CTC 85 LPA (60 fixed + 9 variable + 16 L stock/yr); fine with ~80 L band ±5–10%. No technical signal; take-home LLD already shared.",
+      "actionItems": [
+        "Aabhas Jain: complete LSE take-home assignment",
+        "Abhishek: review take-home, then kick off interviews; confirm last employer/title, venture details, lead scope"
+      ],
+      "conversationHighlight": "\"I'm immediately available… I am okay with 5–10% here and there.\""
     }
   ]
 }

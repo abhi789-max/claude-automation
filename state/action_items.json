@@ -4700,5 +4700,60 @@
     "createdAt": "2026-12-18T07:36:00Z",
     "nudgeThreadTs": "1797579377.585769",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 428,
+    "meetingTitle": "Abhishek / Sarah",
+    "emailThreadId": "1a2888a849dfffa8",
+    "description": "Align revised People-team structure with Nick (Abhishek under Talent Mgmt/Succession Planning + India country BP with Veena; Jyoti under Pillar 3)",
+    "owner": "Sarah Ho",
+    "status": "open",
+    "createdAt": "2026-12-18T10:36:23Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 429,
+    "meetingTitle": "Abhishek / Sarah",
+    "emailThreadId": "1a2888a849dfffa8",
+    "description": "Come back to Abhishek on Monday with Nick's view on the revised scope",
+    "owner": "Sarah Ho",
+    "status": "open",
+    "createdAt": "2026-12-18T10:36:23Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 430,
+    "meetingTitle": "Abhishek / Sarah",
+    "emailThreadId": "1a2888a849dfffa8",
+    "description": "Finalise and show the updated People-team structure to the team by next Wednesday",
+    "owner": "Sarah Ho",
+    "status": "open",
+    "createdAt": "2026-12-18T10:36:23Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 431,
+    "meetingTitle": "Meeting Transcription (Aabhas Jain — LSE Pro Seller screen)",
+    "emailThreadId": "1a287c59c4c6d979",
+    "description": "Complete LSE take-home assignment (already shared)",
+    "owner": "Aabhas Jain",
+    "status": "open",
+    "createdAt": "2026-12-18T10:37:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 432,
+    "meetingTitle": "Meeting Transcription (Aabhas Jain — LSE Pro Seller screen)",
+    "emailThreadId": "1a287c59c4c6d979",
+    "description": "Review Aabhas's take-home, then kick off interviews; confirm last employer/title (Salesforce?), what he built in his finance-copilot venture, and lead/mentoring scope",
+    "owner": "Abhishek Gurani",
+    "status": "open",
+    "createdAt": "2026-12-18T10:37:00Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
