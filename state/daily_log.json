@@ -2064,5 +2064,15 @@
       ],
       "conversationHighlight": "\"The process should be any role gets approved… TA comes in the last.\""
     }
+  ],
+  "2026-12-23": [
+    {
+      "meetingTitle": "Monthly People Sync - Monthly MWB Updates",
+      "type": "General internal meeting",
+      "emailThreadId": "1a2a22116ea28e57",
+      "discussionSummary": "Only the last ~16 minutes were captured, all social: mystery-object game, group photo, holiday wishes. Any earlier business updates were not captured.",
+      "actionItems": [],
+      "conversationHighlight": "Year-end close with holiday wishes."
+    }
   ]
 }
