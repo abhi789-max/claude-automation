@@ -2074,5 +2074,18 @@
       "actionItems": [],
       "conversationHighlight": "Year-end close with holiday wishes."
     }
+  ],
+  "2026-12-24": [
+    {
+      "meetingTitle": "Meeting Transcription (Rajat Jain — LSE Pro Seller screen)",
+      "type": "Candidate interview",
+      "emailThreadId": "1a2a6703f09bd158",
+      "discussionSummary": "Recruiter screen for Lead SE, Pro Seller vertical. Mostly the role/process pitch; no technical signal. Logistics and full notes are in the Slack thread. Recommendation: Insufficient evidence.",
+      "actionItems": [
+        "Abhishek Gurani: Share the JD and LSE take-home assignment with Rajat Jain",
+        "Rajat Jain: Complete LSE take-home assignment (asked to use the long weekend)"
+      ],
+      "conversationHighlight": "Asked how the AI-assisted LLD round works if someone simply pastes the question into the AI."
+    }
   ]
 }

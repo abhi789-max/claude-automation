@@ -688,5 +688,15 @@
     "meetingId": "WLhSzkCHrBxcegl2qSCD",
     "emailThreadId": "1a287c59c4c6d979",
     "lastHandledTs": "1797593768.321049"
+  },
+  {
+    "threadTs": "1798090541.787099",
+    "channelId": "D026A8WF8BY",
+    "candidateName": "Rajat Jain",
+    "roleKey": "lead software engineer pro seller vertical autos home services seller tools pods",
+    "roleLabel": "Lead Software Engineer, Pro Seller vertical (Autos / Home Services / Seller Tools pods)",
+    "meetingId": "iYri6yUJ5BffgV5qK20A",
+    "emailThreadId": "1a2a6703f09bd158",
+    "lastHandledTs": "1798090541.787099"
   }
 ]

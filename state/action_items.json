@@ -4876,5 +4876,27 @@
     "createdAt": "2026-12-21T06:36:00Z",
     "nudgeThreadTs": "1797838616.190609",
     "nudgeChannelId": "D026A8WF8BY"
+  },
+  {
+    "seq": 444,
+    "meetingTitle": "Meeting Transcription (Rajat Jain — LSE Pro Seller screen)",
+    "emailThreadId": "1a2a6703f09bd158",
+    "description": "Share the JD and LSE take-home assignment with Rajat Jain",
+    "owner": "Abhishek Gurani",
+    "status": "open",
+    "createdAt": "2026-12-24T05:35:56Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
+  },
+  {
+    "seq": 445,
+    "meetingTitle": "Meeting Transcription (Rajat Jain — LSE Pro Seller screen)",
+    "emailThreadId": "1a2a6703f09bd158",
+    "description": "Complete LSE take-home assignment (asked to use the long weekend)",
+    "owner": "Rajat Jain",
+    "status": "open",
+    "createdAt": "2026-12-24T05:35:56Z",
+    "nudgeThreadTs": null,
+    "nudgeChannelId": null
   }
 ]
