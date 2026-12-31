@@ -1996,5 +1996,14 @@
     "meetingId": null,
     "emailThreadId": null,
     "lastHandledTs": "1798630506.327969"
+  },
+  {
+    "threadTs": "1798702504.480739",
+    "channelId": "D026A8WF8BY",
+    "meetingTitle": "Open action items check-in — 2026-12-31 (slot 1)",
+    "type": "General internal meeting",
+    "meetingId": null,
+    "emailThreadId": null,
+    "lastHandledTs": "1798702504.480739"
   }
 ]
