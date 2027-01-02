@@ -502,5 +502,9 @@
   "2027-01-01": {
     "nudge1Sent": true,
     "nudge2Sent": true
+  },
+  "2027-01-02": {
+    "nudge1Sent": true,
+    "nudge2Sent": false
   }
 }
